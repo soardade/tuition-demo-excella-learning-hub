@@ -3,234 +3,186 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Big Sam Tuition Centre | Home</title>
+  <title>Curious Crane Learning Centre</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            brand: {
-              dark: '#0D2B4E',
-              primary: '#1B4F8A',
-              blue: '#2E86DE',
-              cyan: '#5CC8F0',
-              orange: '#E8832A',
-              'orange-light': '#FDECD8',
-              light: '#EAF4FD',
-              cream: '#FFF8F0',
-            }
+            sage: { 50: '#f4f8f2', 100: '#e6efe3', 200: '#cddfc7', 300: '#a8c89e', 400: '#8DB580', 500: '#6e9960', 600: '#587c4c', 700: '#46633d', 800: '#3a5033', 900: '#30422b' },
+            plum: { 50: '#f7f3f9', 100: '#ede5f2', 200: '#d9c8e3', 300: '#bfa3cf', 400: '#a07bb8', 500: '#6B4D8A', 600: '#5a3f75', 700: '#4a3461', 800: '#3d2b50', 900: '#332443' },
+            honey: { 50: '#fefbf0', 100: '#fdf5d8', 200: '#faeab0', 300: '#f5db7e', 400: '#E8C84C', 500: '#d4ad2e', 600: '#b88d22', 700: '#96701e', 800: '#7c5b1f', 900: '#674b1e' },
+            cream: { 50: '#FDFCF8', 100: '#F5F0E0', 200: '#EDE5CC', 300: '#e0d4b0' },
+            rose: { 300: '#C890BC', 400: '#b87aad' }
           },
           fontFamily: {
-            display: ['Playfair Display', 'Georgia', 'serif'],
-            body: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Georgia', 'Times New Roman', 'serif'],
+            body: ['Segoe UI', 'Roboto', 'Helvetica Neue', 'sans-serif']
           }
         }
       }
     }
   </script>
   <style>
-    .btn-hover { transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease; }
-    .btn-hover:hover { transform: translateY(-2px); opacity: 0.92; }
-    .btn-hover:active { transform: translateY(0); }
-    .btn-hover:focus-visible { outline: 3px solid #5CC8F0; outline-offset: 2px; }
-    .card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    body { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; }
+    h1, h2, h3, h4 { font-family: Georgia, 'Times New Roman', serif; }
+    .btn-primary { transition: transform 0.2s ease, opacity 0.2s ease; }
+    .btn-primary:hover { transform: translateY(-2px); opacity: 0.92; }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-primary:focus-visible { outline: 3px solid #E8C84C; outline-offset: 2px; }
+    .card-hover { transition: transform 0.2s ease, opacity 0.2s ease; }
     .card-hover:hover { transform: translateY(-4px); }
   </style>
 </head>
-<body class="font-body text-brand-dark bg-white">
+<body class="bg-cream-50 text-gray-800">
 
-  <!-- Nav Bar -->
-  <nav class="bg-brand-dark sticky top-0 z-50" style="box-shadow: 0 2px 16px rgba(13,43,78,0.3);">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16">
-        <a href="index.html" class="flex items-center gap-3">
-          <img src="brand_assets/logo.png" alt="Big Sam Tuition Centre" class="h-14 rounded-md">
-        </a>
-        <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="sm:hidden text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-cyan p-1 rounded">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-        <div class="hidden sm:flex items-center gap-8">
-          <a href="index.html" class="text-brand-cyan font-semibold border-b-2 border-brand-cyan pb-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-cyan">Home</a>
-          <a href="about.html" class="text-gray-300 hover:text-brand-cyan font-medium transition-opacity duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-cyan">About Us</a>
-          <a href="programmes.html" class="text-gray-300 hover:text-brand-cyan font-medium transition-opacity duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-cyan">Programmes</a>
-          <a href="contact.html" class="text-gray-300 hover:text-brand-cyan font-medium transition-opacity duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-cyan">Contact Us</a>
-        </div>
-      </div>
-      <div id="mobile-menu" class="hidden sm:hidden pb-4 space-y-2">
-        <a href="index.html" class="block text-brand-cyan font-semibold py-2">Home</a>
-        <a href="about.html" class="block text-gray-300 hover:text-brand-cyan py-2">About Us</a>
-        <a href="programmes.html" class="block text-gray-300 hover:text-brand-cyan py-2">Programmes</a>
-        <a href="contact.html" class="block text-gray-300 hover:text-brand-cyan py-2">Contact Us</a>
+  <!-- Nav -->
+  <nav class="bg-plum-500 shadow-lg sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="brand_assets/logo.png" alt="Curious Crane Learning Centre" class="h-14 rounded-md">
+        <span class="text-white font-display text-xl hidden sm:inline">Curious Crane</span>
+      </a>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="text-honey-200 font-semibold hover:text-white transition-opacity duration-200">Home</a>
+        <a href="about.html" class="text-plum-200 hover:text-white transition-opacity duration-200">About Us</a>
+        <a href="programmes.html" class="text-plum-200 hover:text-white transition-opacity duration-200">Programmes</a>
+        <a href="contact.html" class="text-plum-200 hover:text-white transition-opacity duration-200">Contact Us</a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="relative bg-gradient-to-br from-brand-dark via-brand-primary to-brand-blue overflow-hidden">
-    <div class="absolute inset-0 opacity-10">
-      <div class="absolute top-10 left-10 w-72 h-72 bg-brand-cyan rounded-full blur-3xl"></div>
-      <div class="absolute bottom-10 right-10 w-96 h-96 bg-brand-orange rounded-full blur-3xl"></div>
+  <!-- Hero -->
+  <section class="relative bg-sage-400 overflow-hidden">
+    <div class="absolute inset-0 opacity-15">
+      <div class="absolute top-10 left-10 w-40 h-40 bg-honey-400 rounded-full blur-sm"></div>
+      <div class="absolute bottom-10 right-20 w-32 h-32 bg-plum-500 rounded-full blur-sm"></div>
+      <div class="absolute top-1/2 left-2/3 w-20 h-20 bg-rose-300 rounded-full blur-sm"></div>
     </div>
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 text-center">
-      <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
-        Empowering Students to<br>
-        <span class="text-brand-cyan">Reach Their Full Potential</span>
-      </h1>
-      <p class="text-lg sm:text-xl text-blue-100 max-w-2xl mx-auto mb-10">
-        At Big Sam Tuition Centre, we provide personalised, results-driven coaching to help every student excel in their academics.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="contact.html" class="btn-hover inline-block bg-brand-orange text-white font-semibold px-8 py-3.5 rounded-lg text-lg" style="box-shadow: 0 4px 14px rgba(232,131,42,0.4);">
-          Enrol Now
-        </a>
-        <a href="programmes.html" class="btn-hover inline-block bg-white/10 backdrop-blur text-white font-semibold px-8 py-3.5 rounded-lg border border-white/20 text-lg">
-          View Programmes
-        </a>
-      </div>
+    <div class="max-w-6xl mx-auto px-4 py-24 md:py-32 text-center relative z-10">
+      <h1 class="text-4xl md:text-6xl text-white mb-6 leading-tight">Learning Starts When<br>You Are <span class="text-honey-400">Curious</span></h1>
+      <p class="text-sage-100 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-body">Nurturing curiosity and building confidence in every student through personalised, expert-led tuition.</p>
+      <a href="contact.html" class="btn-primary inline-block bg-honey-400 text-plum-800 font-bold px-8 py-4 rounded-lg text-lg shadow-lg shadow-honey-400/30">Enquire Now</a>
     </div>
   </section>
 
   <!-- Introduction -->
-  <section class="py-16 sm:py-20 bg-white">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark mb-6">Welcome to Big Sam Tuition Centre</h2>
-      <p class="text-lg text-gray-600 leading-relaxed">
-        Founded with a passion for education, Big Sam Tuition Centre has been nurturing young minds across Singapore. We believe every student has the ability to succeed — they just need the right guidance. Our dedicated team of educators works closely with each student to build strong foundations, develop critical thinking skills, and instil a love for learning that goes beyond the classroom.
-      </p>
-    </div>
+  <section class="max-w-4xl mx-auto px-4 py-20 text-center">
+    <h2 class="text-3xl text-plum-500 mb-6">Welcome to Curious Crane Learning Centre</h2>
+    <p class="text-gray-600 text-lg leading-relaxed font-body">At Curious Crane Learning Centre, we believe every child has the potential to excel. Our dedicated team of experienced educators creates a warm, supportive environment where students develop a genuine love for learning. From Secondary to JC levels, we provide structured guidance that transforms academic challenges into opportunities for growth.</p>
   </section>
 
   <!-- Why Choose Us -->
-  <section class="py-16 sm:py-20 bg-brand-light">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-12">Why Choose Us</h2>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="card-hover bg-white rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,79,138,0.1);">
-          <div class="w-14 h-14 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-5">
-            <svg class="w-7 h-7 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+  <section class="bg-sage-50 py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl text-plum-500 text-center mb-14">Why Choose Us</h2>
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="bg-white rounded-xl p-8 text-center shadow-lg shadow-sage-400/10 card-hover border border-sage-100">
+          <div class="w-16 h-16 bg-sage-200 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-sage-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-dark mb-3">Small Class Sizes</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">Maximum 8 students per class ensures every student receives individual attention and support.</p>
+          <h3 class="text-lg text-plum-600 mb-3">Small Class Sizes</h3>
+          <p class="text-gray-600 text-sm font-body">Maximum 8 students per class ensures every learner gets the attention they deserve.</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,79,138,0.1);">
-          <div class="w-14 h-14 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-5">
-            <svg class="w-7 h-7 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+        <div class="bg-white rounded-xl p-8 text-center shadow-lg shadow-sage-400/10 card-hover border border-sage-100">
+          <div class="w-16 h-16 bg-sage-200 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-sage-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-dark mb-3">Experienced Tutors</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">Our educators are MOE-trained specialists with years of experience in the Singapore curriculum.</p>
+          <h3 class="text-lg text-plum-600 mb-3">Experienced Tutors</h3>
+          <p class="text-gray-600 text-sm font-body">Our educators bring years of teaching experience and deep subject mastery to every lesson.</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,79,138,0.1);">
-          <div class="w-14 h-14 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-5">
-            <svg class="w-7 h-7 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        <div class="bg-white rounded-xl p-8 text-center shadow-lg shadow-sage-400/10 card-hover border border-sage-100">
+          <div class="w-16 h-16 bg-sage-200 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-sage-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-dark mb-3">Proven Results</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">Consistently helping students achieve grade improvements of 2 or more levels within a single year.</p>
+          <h3 class="text-lg text-plum-600 mb-3">Proven Results</h3>
+          <p class="text-gray-600 text-sm font-body">Consistent track record of helping students improve grades and achieve their academic goals.</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,79,138,0.1);">
-          <div class="w-14 h-14 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-5">
-            <svg class="w-7 h-7 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        <div class="bg-white rounded-xl p-8 text-center shadow-lg shadow-sage-400/10 card-hover border border-sage-100">
+          <div class="w-16 h-16 bg-sage-200 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-sage-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-dark mb-3">Personalised Attention</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">Customised learning plans tailored to each student's strengths, weaknesses, and learning pace.</p>
+          <h3 class="text-lg text-plum-600 mb-3">Personalised Attention</h3>
+          <p class="text-gray-600 text-sm font-body">Tailored learning plans that address each student's unique strengths and areas for improvement.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Statistics -->
-  <section class="py-16 sm:py-20 bg-gradient-to-r from-brand-dark to-brand-primary">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+  <section class="bg-plum-500 py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-8 text-center">
         <div>
-          <p class="font-display text-4xl sm:text-5xl font-bold text-brand-cyan mb-2">95%</p>
-          <p class="text-blue-200 font-medium">Pass Rate</p>
+          <p class="text-5xl font-display text-honey-400 mb-2">95%</p>
+          <p class="text-plum-200 font-body">Pass Rate</p>
         </div>
         <div>
-          <p class="font-display text-4xl sm:text-5xl font-bold text-brand-cyan mb-2">500+</p>
-          <p class="text-blue-200 font-medium">Students Taught</p>
+          <p class="text-5xl font-display text-honey-400 mb-2">500+</p>
+          <p class="text-plum-200 font-body">Students Taught</p>
         </div>
         <div>
-          <p class="font-display text-4xl sm:text-5xl font-bold text-brand-cyan mb-2">10+</p>
-          <p class="text-blue-200 font-medium">Years of Experience</p>
+          <p class="text-5xl font-display text-honey-400 mb-2">10+</p>
+          <p class="text-plum-200 font-body">Years of Experience</p>
         </div>
         <div>
-          <p class="font-display text-4xl sm:text-5xl font-bold text-brand-cyan mb-2">8:1</p>
-          <p class="text-blue-200 font-medium">Student-to-Tutor Ratio</p>
+          <p class="text-5xl font-display text-honey-400 mb-2">4.9</p>
+          <p class="text-plum-200 font-body">Parent Rating</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Programmes Preview -->
-  <section class="py-16 sm:py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-4">Our Programmes</h2>
-      <p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">Comprehensive tuition programmes designed for Secondary and Junior College students across all key subjects.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="card-hover bg-brand-light rounded-xl p-8 border border-blue-100">
-          <div class="w-12 h-12 bg-brand-blue/15 rounded-lg flex items-center justify-center mb-4">
-            <span class="text-brand-blue font-bold text-lg">S1-2</span>
+  <section class="py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl text-plum-500 text-center mb-14">Our Programmes</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <a href="programmes.html" class="bg-white rounded-xl p-8 shadow-lg shadow-sage-400/10 card-hover block">
+          <div class="w-12 h-12 bg-sage-100 rounded-lg flex items-center justify-center mb-4">
+            <span class="text-sage-600 font-display text-lg">Sec</span>
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-dark mb-2">Lower Secondary</h3>
-          <p class="text-gray-600 text-sm mb-4">Build strong foundations in Math, Science, and English for Secondary 1 and 2 students.</p>
-          <a href="programmes.html" class="text-brand-blue font-semibold text-sm hover:text-brand-primary btn-hover inline-block">View Details &rarr;</a>
-        </div>
-        <div class="card-hover bg-brand-light rounded-xl p-8 border border-blue-100">
-          <div class="w-12 h-12 bg-brand-blue/15 rounded-lg flex items-center justify-center mb-4">
-            <span class="text-brand-blue font-bold text-lg">S3-4</span>
+          <h3 class="text-xl text-plum-600 mb-2">Secondary 1-2</h3>
+          <p class="text-gray-600 text-sm font-body">Build strong foundations in Math, Science, and English with engaging, concept-driven lessons.</p>
+        </a>
+        <a href="programmes.html" class="bg-white rounded-xl p-8 shadow-lg shadow-sage-400/10 card-hover block">
+          <div class="w-12 h-12 bg-sage-100 rounded-lg flex items-center justify-center mb-4">
+            <span class="text-sage-600 font-display text-lg">Sec</span>
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-dark mb-2">Upper Secondary</h3>
-          <p class="text-gray-600 text-sm mb-4">Intensive exam preparation for O-Level students in Math, Science, and English.</p>
-          <a href="programmes.html" class="text-brand-blue font-semibold text-sm hover:text-brand-primary btn-hover inline-block">View Details &rarr;</a>
-        </div>
-        <div class="card-hover bg-brand-light rounded-xl p-8 border border-blue-100">
-          <div class="w-12 h-12 bg-brand-blue/15 rounded-lg flex items-center justify-center mb-4">
-            <span class="text-brand-blue font-bold text-lg">JC</span>
+          <h3 class="text-xl text-plum-600 mb-2">Secondary 3-4</h3>
+          <p class="text-gray-600 text-sm font-body">Intensive exam preparation with targeted practice and proven strategies for O-Level success.</p>
+        </a>
+        <a href="programmes.html" class="bg-white rounded-xl p-8 shadow-lg shadow-sage-400/10 card-hover block">
+          <div class="w-12 h-12 bg-plum-100 rounded-lg flex items-center justify-center mb-4">
+            <span class="text-plum-600 font-display text-lg">JC</span>
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-dark mb-2">Junior College</h3>
-          <p class="text-gray-600 text-sm mb-4">A-Level specialist coaching in H2 Math, Physics, Chemistry, and General Paper.</p>
-          <a href="programmes.html" class="text-brand-blue font-semibold text-sm hover:text-brand-primary btn-hover inline-block">View Details &rarr;</a>
-        </div>
+          <h3 class="text-xl text-plum-600 mb-2">JC 1-2</h3>
+          <p class="text-gray-600 text-sm font-body">Master H2 subjects with in-depth content coverage, rigorous practice, and exam techniques.</p>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="py-16 sm:py-20 bg-brand-cream">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-12">What Our Students Say</h2>
-      <div class="grid sm:grid-cols-2 gap-8 max-w-4xl mx-auto">
-        <div class="bg-white rounded-xl p-8 relative" style="box-shadow: 0 4px 20px rgba(232,131,42,0.08);">
-          <div class="absolute -top-4 left-8 text-brand-orange text-6xl font-display leading-none">&ldquo;</div>
-          <p class="text-gray-600 leading-relaxed mb-6 pt-4">
-            Big Sam Tuition Centre helped me improve my Math grade from a C5 to an A2 in just 8 months. The tutors really take the time to understand how you learn and tailor lessons to your needs.
-          </p>
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-brand-blue/15 flex items-center justify-center">
-              <span class="text-brand-blue font-bold text-sm">JL</span>
-            </div>
-            <div>
-              <p class="font-semibold text-brand-dark text-sm">Jonathan Lim</p>
-              <p class="text-gray-500 text-xs">Sec 4 — Bukit Panjang Govt. High School</p>
-            </div>
+  <!-- Reviews -->
+  <section class="bg-cream-100 py-20">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-3xl text-plum-500 text-center mb-14">What Our Students Say</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-sage-400/10">
+          <div class="text-honey-400 text-4xl font-display mb-4">&ldquo;</div>
+          <p class="text-gray-600 font-body mb-6 leading-relaxed">The teachers at Curious Crane really care about each student. My grades improved from C5 to A2 in just two terms. The small class size meant I could always ask questions without feeling shy.</p>
+          <div class="border-t border-sage-100 pt-4">
+            <p class="font-semibold text-plum-600">Rachel Tan</p>
+            <p class="text-sm text-gray-500 font-body">Sec 4, Crescent Girls' School</p>
           </div>
         </div>
-        <div class="bg-white rounded-xl p-8 relative" style="box-shadow: 0 4px 20px rgba(232,131,42,0.08);">
-          <div class="absolute -top-4 left-8 text-brand-orange text-6xl font-display leading-none">&ldquo;</div>
-          <p class="text-gray-600 leading-relaxed mb-6 pt-4">
-            I was struggling with H2 Chemistry but the structured approach at Big Sam made complex topics so much clearer. My confidence grew and I scored a B in my A-Levels. Highly recommended!
-          </p>
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-brand-blue/15 flex items-center justify-center">
-              <span class="text-brand-blue font-bold text-sm">ST</span>
-            </div>
-            <div>
-              <p class="font-semibold text-brand-dark text-sm">Sarah Tan</p>
-              <p class="text-gray-500 text-xs">JC 2 — Anderson Serangoon Junior College</p>
-            </div>
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-sage-400/10">
+          <div class="text-honey-400 text-4xl font-display mb-4">&ldquo;</div>
+          <p class="text-gray-600 font-body mb-6 leading-relaxed">I struggled with H2 Chemistry until I joined Curious Crane. The structured approach and practice papers helped me gain confidence. I scored an A in the A-Levels — something I never thought possible.</p>
+          <div class="border-t border-sage-100 pt-4">
+            <p class="font-semibold text-plum-600">Daniel Lim</p>
+            <p class="text-sm text-gray-500 font-body">JC 2, Hwa Chong Institution</p>
           </div>
         </div>
       </div>
@@ -238,33 +190,31 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-brand-dark text-gray-300 py-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid sm:grid-cols-3 gap-8">
+  <footer class="bg-plum-800 text-plum-200 py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
         <div>
-          <img src="brand_assets/logo.png" alt="Big Sam Tuition Centre" class="h-12 rounded-md mb-4">
-          <p class="text-sm text-gray-400">Empowering students to reach their full potential through personalised, quality education.</p>
+          <img src="brand_assets/logo.png" alt="Curious Crane Learning Centre" class="h-12 rounded-md mb-4">
+          <p class="text-sm font-body">Nurturing curiosity and building confidence in every student.</p>
         </div>
         <div>
-          <h4 class="font-display text-white font-bold mb-4">Quick Links</h4>
-          <ul class="space-y-2 text-sm">
-            <li><a href="index.html" class="hover:text-brand-cyan transition-opacity duration-200">Home</a></li>
-            <li><a href="about.html" class="hover:text-brand-cyan transition-opacity duration-200">About Us</a></li>
-            <li><a href="programmes.html" class="hover:text-brand-cyan transition-opacity duration-200">Programmes</a></li>
-            <li><a href="contact.html" class="hover:text-brand-cyan transition-opacity duration-200">Contact Us</a></li>
-          </ul>
+          <h4 class="text-white text-lg mb-4">Quick Links</h4>
+          <div class="flex flex-col gap-2">
+            <a href="index.html" class="text-sm hover:text-white transition-opacity duration-200 font-body">Home</a>
+            <a href="about.html" class="text-sm hover:text-white transition-opacity duration-200 font-body">About Us</a>
+            <a href="programmes.html" class="text-sm hover:text-white transition-opacity duration-200 font-body">Programmes</a>
+            <a href="contact.html" class="text-sm hover:text-white transition-opacity duration-200 font-body">Contact Us</a>
+          </div>
         </div>
         <div>
-          <h4 class="font-display text-white font-bold mb-4">Contact</h4>
-          <ul class="space-y-2 text-sm">
-            <li><a href="mailto:info@bigsamtuitiongroup.com" class="hover:text-brand-cyan transition-opacity duration-200">info@bigsamtuitiongroup.com</a></li>
-            <li>123 Bukit Timah Road, #02-01</li>
-            <li>Singapore 259700</li>
-          </ul>
+          <h4 class="text-white text-lg mb-4">Contact</h4>
+          <p class="text-sm font-body mb-1">curiouscrane.mgmt@gmail.com</p>
+          <p class="text-sm font-body mb-1">+65 9123 4567</p>
+          <p class="text-sm font-body">Mon - Fri: 2pm - 9pm<br>Sat - Sun: 9am - 6pm</p>
         </div>
       </div>
-      <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-gray-500">
-        &copy; 2026 Big Sam Tuition Centre. All rights reserved.
+      <div class="border-t border-plum-700 pt-6 text-center">
+        <p class="text-xs font-body">&copy; 2025 Curious Crane Learning Centre. All rights reserved.</p>
       </div>
     </div>
   </footer>
