@@ -3,104 +3,124 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us — Curious Crane Learning Centre</title>
+  <title>About Us — Distinct Learning Centre</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            sage: { 50: '#f4f8f2', 100: '#e6efe3', 200: '#cddfc7', 300: '#a8c89e', 400: '#8DB580', 500: '#6e9960', 600: '#587c4c', 700: '#46633d', 800: '#3a5033', 900: '#30422b' },
-            plum: { 50: '#f7f3f9', 100: '#ede5f2', 200: '#d9c8e3', 300: '#bfa3cf', 400: '#a07bb8', 500: '#6B4D8A', 600: '#5a3f75', 700: '#4a3461', 800: '#3d2b50', 900: '#332443' },
-            honey: { 50: '#fefbf0', 100: '#fdf5d8', 200: '#faeab0', 300: '#f5db7e', 400: '#E8C84C', 500: '#d4ad2e', 600: '#b88d22', 700: '#96701e', 800: '#7c5b1f', 900: '#674b1e' },
-            cream: { 50: '#FDFCF8', 100: '#F5F0E0', 200: '#EDE5CC', 300: '#e0d4b0' },
-            rose: { 300: '#C890BC', 400: '#b87aad' }
+            brand: {
+              pink: '#E91E7B',
+              'pink-light': '#F472A8',
+              'pink-dark': '#C4165F',
+              blue: '#0077C0',
+              'blue-light': '#3399D6',
+              'blue-dark': '#005A94',
+              navy: '#1B2A5B',
+              'navy-light': '#2A3F7E',
+              'navy-dark': '#111B3E',
+            }
           },
           fontFamily: {
-            display: ['Georgia', 'Times New Roman', 'serif'],
-            body: ['Segoe UI', 'Roboto', 'Helvetica Neue', 'sans-serif']
+            heading: ['Georgia', 'serif'],
+            body: ['Roboto', 'system-ui', 'sans-serif'],
           }
         }
       }
     }
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; }
-    h1, h2, h3, h4 { font-family: Georgia, 'Times New Roman', serif; }
-    .btn-primary { transition: transform 0.2s ease, opacity 0.2s ease; }
-    .btn-primary:hover { transform: translateY(-2px); opacity: 0.92; }
-    .btn-primary:active { transform: translateY(0); }
-    .btn-primary:focus-visible { outline: 3px solid #E8C84C; outline-offset: 2px; }
-    .card-hover { transition: transform 0.2s ease, opacity 0.2s ease; }
+    body { font-family: 'Roboto', system-ui, sans-serif; }
+    h1, h2, h3, h4, h5 { font-family: Georgia, serif; }
+    .card-hover { transition: transform 0.2s, opacity 0.2s; }
     .card-hover:hover { transform: translateY(-4px); }
   </style>
 </head>
-<body class="bg-cream-50 text-gray-800">
+<body class="bg-white text-gray-800 font-body">
 
   <!-- Nav -->
-  <nav class="bg-plum-500 shadow-lg sticky top-0 z-50">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+  <nav class="bg-brand-navy sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Curious Crane Learning Centre" class="h-14 rounded-md">
-        <span class="text-white font-display text-xl hidden sm:inline">Curious Crane</span>
+        <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-14 rounded-md bg-white p-1">
       </a>
-      <div class="flex items-center gap-6">
-        <a href="index.html" class="text-plum-200 hover:text-white transition-opacity duration-200">Home</a>
-        <a href="about.html" class="text-honey-200 font-semibold hover:text-white transition-opacity duration-200">About Us</a>
-        <a href="programmes.html" class="text-plum-200 hover:text-white transition-opacity duration-200">Programmes</a>
-        <a href="contact.html" class="text-plum-200 hover:text-white transition-opacity duration-200">Contact Us</a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Home</a>
+        <a href="about.html" class="text-white font-medium hover:text-brand-pink-light transition-opacity duration-200">About Us</a>
+        <a href="programmes.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Programmes</a>
+        <a href="contact.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a>
       </div>
+      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-pink" aria-label="Menu">&#9776;</button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-navy-dark px-6 pb-4">
+      <a href="index.html" class="block py-2 text-white/80">Home</a>
+      <a href="about.html" class="block py-2 text-white font-medium">About Us</a>
+      <a href="programmes.html" class="block py-2 text-white/80">Programmes</a>
+      <a href="contact.html" class="block py-2 text-white/80">Contact Us</a>
     </div>
   </nav>
 
   <!-- Hero Banner -->
-  <section class="bg-sage-400 py-20 text-center">
-    <h1 class="text-4xl md:text-5xl text-white">About Us</h1>
-    <p class="text-sage-100 mt-4 text-lg font-body">Get to know the team behind your child's success</p>
+  <section class="bg-gradient-to-br from-brand-navy via-brand-navy-dark to-brand-blue py-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">About Us</h1>
+      <p class="text-white/70 text-lg">Discover our story, our mission, and the people behind Distinct Learning Centre.</p>
+    </div>
   </section>
 
   <!-- Founder's Message -->
   <section class="py-20">
-    <div class="max-w-5xl mx-auto px-4">
-      <div class="grid md:grid-cols-5 gap-12 items-center">
-        <div class="md:col-span-2 flex justify-center">
-          <img src="https://placehold.co/320x400/8DB580/ffffff?text=Founder" alt="Founder" class="rounded-xl shadow-lg shadow-sage-400/20 w-full max-w-xs">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <img src="https://placehold.co/500x600/1B2A5B/ffffff?text=Our+Founder" alt="Founder" class="rounded-xl shadow-lg shadow-brand-navy/10 w-full">
         </div>
-        <div class="md:col-span-3">
-          <h2 class="text-3xl text-plum-500 mb-6">Founder's Message</h2>
-          <p class="text-gray-600 font-body leading-relaxed mb-4">When I founded Curious Crane Learning Centre, I had a simple vision: to create a space where every student feels safe to ask questions, make mistakes, and discover the joy of learning. Too many students lose confidence because they're afraid to be curious.</p>
-          <p class="text-gray-600 font-body leading-relaxed mb-4">Over the years, we've built a community of passionate educators who share this belief. We don't just teach subjects — we teach students how to think, how to approach problems, and how to believe in their own potential.</p>
-          <p class="text-gray-600 font-body leading-relaxed">Every child who walks through our doors deserves to feel that learning is an adventure, not a burden. That's the Curious Crane promise.</p>
-          <p class="text-plum-500 font-display mt-6 text-lg italic">— Ms. Lim Wei Ling, Founder</p>
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold text-brand-navy mb-6">Founder's Message</h2>
+          <p class="text-gray-600 leading-relaxed mb-4">When I founded Distinct Learning Centre, I had a simple vision: to create a learning environment where every student feels seen, heard, and empowered to reach their full potential.</p>
+          <p class="text-gray-600 leading-relaxed mb-4">Having spent years in education, I saw firsthand how the right guidance at the right time can transform a student's academic journey. Too many bright minds were falling through the cracks of large classrooms, and I wanted to change that.</p>
+          <p class="text-gray-600 leading-relaxed">Today, Distinct Learning Centre stands as a testament to that mission — a place where quality education meets genuine care. Our team of passionate educators works tirelessly to ensure that every student who walks through our doors leaves with greater confidence, deeper understanding, and the tools they need to excel.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Our Methodology -->
-  <section class="bg-sage-50 py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="text-3xl text-plum-500 text-center mb-14">Our Methodology</h2>
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-brand-navy text-center mb-14">Our Methodology</h2>
       <div class="grid md:grid-cols-4 gap-8">
-        <div class="bg-white rounded-xl p-8 text-center shadow-lg shadow-sage-400/10">
-          <div class="w-14 h-14 bg-sage-400 text-white rounded-full flex items-center justify-center mx-auto mb-5 text-2xl font-display">1</div>
-          <h3 class="text-lg text-plum-600 mb-3">Assess</h3>
-          <p class="text-gray-600 text-sm font-body">We begin with a diagnostic assessment to understand each student's strengths, weaknesses, and learning style.</p>
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
+          <div class="w-14 h-14 bg-brand-pink rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-white font-bold text-xl">1</span>
+          </div>
+          <h3 class="text-lg font-bold text-brand-navy mb-3">Assess</h3>
+          <p class="text-gray-600 text-sm">We begin by identifying each student's strengths, weaknesses, and learning style through diagnostic assessments.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 text-center shadow-lg shadow-sage-400/10">
-          <div class="w-14 h-14 bg-sage-400 text-white rounded-full flex items-center justify-center mx-auto mb-5 text-2xl font-display">2</div>
-          <h3 class="text-lg text-plum-600 mb-3">Plan</h3>
-          <p class="text-gray-600 text-sm font-body">Our tutors craft a personalised learning roadmap targeting specific gaps while building on existing knowledge.</p>
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
+          <div class="w-14 h-14 bg-brand-pink rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-white font-bold text-xl">2</span>
+          </div>
+          <h3 class="text-lg font-bold text-brand-navy mb-3">Plan</h3>
+          <p class="text-gray-600 text-sm">A customised learning plan is developed, targeting specific areas for improvement aligned to the school syllabus.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 text-center shadow-lg shadow-sage-400/10">
-          <div class="w-14 h-14 bg-sage-400 text-white rounded-full flex items-center justify-center mx-auto mb-5 text-2xl font-display">3</div>
-          <h3 class="text-lg text-plum-600 mb-3">Engage</h3>
-          <p class="text-gray-600 text-sm font-body">Interactive lessons with real-world applications keep students engaged and help concepts stick long-term.</p>
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
+          <div class="w-14 h-14 bg-brand-pink rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-white font-bold text-xl">3</span>
+          </div>
+          <h3 class="text-lg font-bold text-brand-navy mb-3">Teach</h3>
+          <p class="text-gray-600 text-sm">Our tutors deliver engaging lessons in small groups, using proven teaching techniques and real exam questions.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 text-center shadow-lg shadow-sage-400/10">
-          <div class="w-14 h-14 bg-sage-400 text-white rounded-full flex items-center justify-center mx-auto mb-5 text-2xl font-display">4</div>
-          <h3 class="text-lg text-plum-600 mb-3">Review</h3>
-          <p class="text-gray-600 text-sm font-body">Regular progress reviews and parent updates ensure everyone stays aligned on the student's development.</p>
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
+          <div class="w-14 h-14 bg-brand-pink rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-white font-bold text-xl">4</span>
+          </div>
+          <h3 class="text-lg font-bold text-brand-navy mb-3">Review</h3>
+          <p class="text-gray-600 text-sm">Regular progress reviews and parent updates ensure students stay on track and continuously improve.</p>
         </div>
       </div>
     </div>
@@ -108,31 +128,31 @@
 
   <!-- Teaching Team -->
   <section class="py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="text-3xl text-plum-500 text-center mb-14">Our Teaching Team</h2>
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-brand-navy text-center mb-14">Our Teaching Team</h2>
       <div class="grid md:grid-cols-3 gap-8">
-        <div class="bg-white rounded-xl overflow-hidden shadow-lg shadow-plum-500/10 card-hover">
-          <img src="https://placehold.co/400x300/6B4D8A/ffffff?text=Ms+Lim" alt="Ms. Lim Wei Ling" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-navy/8 border border-gray-100">
+          <img src="https://placehold.co/400x350/0077C0/ffffff?text=Mr+Lim" alt="Mr Lim" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-lg text-plum-600 mb-1">Ms. Lim Wei Ling</h3>
-            <p class="text-sage-500 text-sm font-semibold mb-3 font-body">Mathematics</p>
-            <p class="text-gray-600 text-sm font-body">NUS Mathematics graduate with 12 years of teaching experience. Specialises in making abstract concepts intuitive and accessible.</p>
+            <h3 class="text-xl font-bold text-brand-navy mb-1">Mr Daniel Lim</h3>
+            <p class="text-brand-pink font-medium text-sm mb-3">Mathematics</p>
+            <p class="text-gray-600 text-sm">NIE-trained educator with over 12 years of experience teaching O-Level and A-Level Mathematics. Passionate about making complex concepts accessible.</p>
           </div>
         </div>
-        <div class="bg-white rounded-xl overflow-hidden shadow-lg shadow-plum-500/10 card-hover">
-          <img src="https://placehold.co/400x300/6B4D8A/ffffff?text=Mr+Tan" alt="Mr. Tan Keng Huat" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-navy/8 border border-gray-100">
+          <img src="https://placehold.co/400x350/E91E7B/ffffff?text=Ms+Chen" alt="Ms Chen" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-lg text-plum-600 mb-1">Mr. Tan Keng Huat</h3>
-            <p class="text-sage-500 text-sm font-semibold mb-3 font-body">Physics & Chemistry</p>
-            <p class="text-gray-600 text-sm font-body">Former MOE teacher with 8 years of experience. Known for his engaging experiments and clear explanations of complex scientific principles.</p>
+            <h3 class="text-xl font-bold text-brand-navy mb-1">Ms Rachel Chen</h3>
+            <p class="text-brand-pink font-medium text-sm mb-3">Science</p>
+            <p class="text-gray-600 text-sm">NUS Science graduate with 8 years of tutoring experience. Specialises in Physics and Chemistry with a hands-on experimental approach.</p>
           </div>
         </div>
-        <div class="bg-white rounded-xl overflow-hidden shadow-lg shadow-plum-500/10 card-hover">
-          <img src="https://placehold.co/400x300/6B4D8A/ffffff?text=Ms+Chen" alt="Ms. Chen Mei Xuan" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-navy/8 border border-gray-100">
+          <img src="https://placehold.co/400x350/1B2A5B/ffffff?text=Ms+Tan" alt="Ms Tan" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-lg text-plum-600 mb-1">Ms. Chen Mei Xuan</h3>
-            <p class="text-sage-500 text-sm font-semibold mb-3 font-body">English & GP</p>
-            <p class="text-gray-600 text-sm font-body">NTU English Literature graduate. Passionate about helping students develop strong analytical and communication skills for academic success.</p>
+            <h3 class="text-xl font-bold text-brand-navy mb-1">Ms Amanda Tan</h3>
+            <p class="text-brand-pink font-medium text-sm mb-3">English &amp; GP</p>
+            <p class="text-gray-600 text-sm">Former MOE English teacher with a Master's in Education. Expert in essay writing, comprehension strategies, and General Paper preparation.</p>
           </div>
         </div>
       </div>
@@ -140,34 +160,42 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-plum-800 text-plum-200 py-12">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="grid md:grid-cols-3 gap-8 mb-8">
+  <footer class="bg-brand-navy-dark text-white">
+    <div class="max-w-7xl mx-auto px-6 py-14">
+      <div class="grid md:grid-cols-3 gap-10">
         <div>
-          <img src="brand_assets/logo.png" alt="Curious Crane Learning Centre" class="h-12 rounded-md mb-4">
-          <p class="text-sm font-body">Nurturing curiosity and building confidence in every student.</p>
+          <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-16 rounded-md bg-white p-1 mb-4">
+          <p class="text-white/60 text-sm leading-relaxed">Empowering students to achieve academic excellence through personalised learning and dedicated mentorship.</p>
         </div>
         <div>
-          <h4 class="text-white text-lg mb-4">Quick Links</h4>
-          <div class="flex flex-col gap-2">
-            <a href="index.html" class="text-sm hover:text-white transition-opacity duration-200 font-body">Home</a>
-            <a href="about.html" class="text-sm hover:text-white transition-opacity duration-200 font-body">About Us</a>
-            <a href="programmes.html" class="text-sm hover:text-white transition-opacity duration-200 font-body">Programmes</a>
-            <a href="contact.html" class="text-sm hover:text-white transition-opacity duration-200 font-body">Contact Us</a>
-          </div>
+          <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Home</a></li>
+            <li><a href="about.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">About Us</a></li>
+            <li><a href="programmes.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Programmes</a></li>
+            <li><a href="contact.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a></li>
+          </ul>
         </div>
         <div>
-          <h4 class="text-white text-lg mb-4">Contact</h4>
-          <p class="text-sm font-body mb-1">curiouscrane.mgmt@gmail.com</p>
-          <p class="text-sm font-body mb-1">+65 9123 4567</p>
-          <p class="text-sm font-body">Mon - Fri: 2pm - 9pm<br>Sat - Sun: 9am - 6pm</p>
+          <h4 class="font-bold text-lg mb-4">Contact</h4>
+          <ul class="space-y-2 text-white/70 text-sm">
+            <li>Email: distinctsc@gmail.com</li>
+            <li>Phone: +65 9123 4567</li>
+            <li>Mon – Fri: 2:00 PM – 9:30 PM</li>
+            <li>Sat – Sun: 9:00 AM – 6:00 PM</li>
+          </ul>
         </div>
       </div>
-      <div class="border-t border-plum-700 pt-6 text-center">
-        <p class="text-xs font-body">&copy; 2025 Curious Crane Learning Centre. All rights reserved.</p>
+      <div class="border-t border-white/10 mt-10 pt-8 text-center text-white/40 text-sm">
+        &copy; 2025 Distinct Learning Centre. All rights reserved.
       </div>
     </div>
   </footer>
 
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
 </body>
 </html>
