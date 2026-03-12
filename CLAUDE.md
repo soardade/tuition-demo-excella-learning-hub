@@ -9,6 +9,11 @@ You build branded multi-page websites for tuition centres. You receive brand ass
 
 ## Workflow
 
+### Step 0: Identify School & Set Up Assets
+- Derive the school slug from the user's request (lowercase, spaces to hyphens)
+- Run `./setup-assets.sh {slug}` to copy the school's logo and brand.json into `brand_assets/`
+- If no matching folder exists in `Tuition_Brand_Assets/`, inform the user
+
 ### Step 1: Read Inputs
 - Read `brand_assets/brand.json` for: school_name, colors[], email
 - Note the logo at `brand_assets/logo.png`
@@ -99,6 +104,7 @@ Create these 4 HTML files with a shared nav bar and footer:
 ### Step 5: Deploy to GitHub
 - Derive the school slug from brand.json school_name (lowercased, spaces to hyphens)
 - Initialize a git repository if not already done
+- If a git remote `origin` already exists (from a previous school build), remove it first: `git remote remove origin`
 - Create a `.gitignore` (exclude `temporary_screenshots/`, `node_modules/`, `.env`, `brand_assets/`, `output/`, `Tuition_Brand_Assets/`)
 - Stage and commit all site files
 - Create repo and push: `/opt/homebrew/bin/gh repo create soardade/tuition-demo-{school-slug} --public --source=. --push`
@@ -115,7 +121,9 @@ Create these 4 HTML files with a shared nav bar and footer:
 ## Local Server
 - Always serve on localhost — never screenshot a `file:///` URL
 - Start the dev server: `node serve.mjs` (serves project root at http://localhost:3000)
+- Check if server is already running: `lsof -ti:3000`
 - If the server is already running, do not start a second instance
+- Stop the server when done: `kill $(lsof -ti:3000)`
 
 ## Screenshot Tool
 - Take screenshots: `node screenshot.mjs http://localhost:3000`
@@ -157,7 +165,7 @@ The design should follow these patterns from the reference site:
 - Do not add sections not specified in the page specs
 - Do not stop after one screenshot pass — minimum 2 rounds across all pages
 - Do not use `transition-all`
-- Do not invent brand colors — only use what's in brand.json
+- Do not invent brand colors — use brand.json colors, or extract from logo if brand.json has generic defaults (see Brand Asset Rules)
 - Always read brand_assets/ before designing
 - Always delete all temporary screenshots before taking final output screenshots
 - Final screenshots go in `output/`, not `temporary_screenshots/`

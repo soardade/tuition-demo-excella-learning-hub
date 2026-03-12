@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Distinct Learning Centre — Making Lives Count</title>
+  <title>Dowell Tuition Centre — Quality & Excellence</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -11,15 +11,14 @@
         extend: {
           colors: {
             brand: {
-              pink: '#E91E7B',
-              'pink-light': '#F472A8',
-              'pink-dark': '#C4165F',
-              blue: '#0077C0',
-              'blue-light': '#3399D6',
-              'blue-dark': '#005A94',
-              navy: '#1B2A5B',
-              'navy-light': '#2A3F7E',
-              'navy-dark': '#111B3E',
+              red: '#C41E2A',
+              'red-light': '#E8505A',
+              'red-dark': '#8B1520',
+              dark: '#1C1C2E',
+              'dark-light': '#2A2A42',
+              'dark-dark': '#121220',
+              cream: '#FEF2F2',
+              gold: '#D4942A',
             }
           },
           fontFamily: {
@@ -37,12 +36,12 @@
     body { font-family: 'Roboto', system-ui, sans-serif; }
     h1, h2, h3, h4, h5 { font-family: Georgia, serif; }
     .btn-primary {
-      background-color: #E91E7B;
+      background-color: #C41E2A;
       transition: transform 0.2s, opacity 0.2s;
     }
     .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
     .btn-primary:active { transform: translateY(0); }
-    .btn-primary:focus-visible { outline: 3px solid #F472A8; outline-offset: 2px; }
+    .btn-primary:focus-visible { outline: 3px solid #E8505A; outline-offset: 2px; }
     .card-hover { transition: transform 0.2s, opacity 0.2s; }
     .card-hover:hover { transform: translateY(-4px); }
   </style>
@@ -50,20 +49,20 @@
 <body class="bg-white text-gray-800 font-body">
 
   <!-- Nav -->
-  <nav class="bg-brand-navy sticky top-0 z-50 shadow-lg">
+  <nav class="bg-brand-dark sticky top-0 z-50 shadow-lg">
     <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-14 rounded-md bg-white p-1">
+        <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-14 rounded-md bg-white p-1">
       </a>
       <div class="hidden md:flex items-center gap-8">
-        <a href="index.html" class="text-white font-medium hover:text-brand-pink-light transition-opacity duration-200">Home</a>
-        <a href="about.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">About Us</a>
-        <a href="programmes.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Programmes</a>
-        <a href="contact.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a>
+        <a href="index.html" class="text-white font-medium hover:text-brand-red-light transition-opacity duration-200">Home</a>
+        <a href="about.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">About Us</a>
+        <a href="programmes.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Programmes</a>
+        <a href="contact.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Contact Us</a>
       </div>
-      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-pink" aria-label="Menu">&#9776;</button>
+      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-red" aria-label="Menu">&#9776;</button>
     </div>
-    <div id="mobile-menu" class="hidden md:hidden bg-brand-navy-dark px-6 pb-4">
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-dark-dark px-6 pb-4">
       <a href="index.html" class="block py-2 text-white font-medium">Home</a>
       <a href="about.html" class="block py-2 text-white/80">About Us</a>
       <a href="programmes.html" class="block py-2 text-white/80">Programmes</a>
@@ -72,57 +71,57 @@
   </nav>
 
   <!-- Hero -->
-  <section class="relative bg-gradient-to-br from-brand-navy via-brand-navy-dark to-brand-blue overflow-hidden">
+  <section class="relative bg-gradient-to-br from-brand-dark via-brand-dark-dark to-brand-dark-light overflow-hidden">
     <div class="absolute inset-0 opacity-10">
-      <div class="absolute top-10 left-10 w-72 h-72 bg-brand-pink rounded-full blur-3xl"></div>
-      <div class="absolute bottom-10 right-10 w-96 h-96 bg-brand-blue-light rounded-full blur-3xl"></div>
+      <div class="absolute top-10 left-10 w-72 h-72 bg-brand-red rounded-full blur-3xl"></div>
+      <div class="absolute bottom-10 right-10 w-96 h-96 bg-brand-red-light rounded-full blur-3xl"></div>
     </div>
     <div class="relative max-w-7xl mx-auto px-6 py-24 md:py-32 text-center">
-      <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">Distinct Learning Centre</h1>
-      <p class="text-xl md:text-2xl text-white/80 mb-10 max-w-2xl mx-auto">Empowering students to achieve academic excellence through personalised learning and dedicated mentorship.</p>
-      <a href="contact.html" class="btn-primary inline-block px-10 py-4 text-white font-semibold rounded-lg text-lg shadow-lg shadow-brand-pink/30">Enrol Today</a>
+      <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">Dowell Tuition Centre</h1>
+      <p class="text-xl md:text-2xl text-white/80 mb-10 max-w-2xl mx-auto">Quality and excellence in education — empowering students to reach their highest potential.</p>
+      <a href="contact.html" class="btn-primary inline-block px-10 py-4 text-white font-semibold rounded-lg text-lg shadow-lg shadow-brand-red/30">Enrol Today</a>
     </div>
   </section>
 
   <!-- Introduction -->
   <section class="py-20 bg-gray-50">
     <div class="max-w-4xl mx-auto px-6 text-center">
-      <h2 class="text-3xl md:text-4xl font-bold text-brand-navy mb-6">Making Lives Count</h2>
-      <p class="text-lg text-gray-600 leading-relaxed">At Distinct Learning Centre, we believe every student has unique potential waiting to be unlocked. Our experienced educators provide tailored guidance, helping students build confidence, master key concepts, and develop a lifelong love for learning. From Secondary to JC levels, we are committed to nurturing academic growth in a supportive and engaging environment.</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-6">Committed to Your Success</h2>
+      <p class="text-lg text-gray-600 leading-relaxed">At Dowell Tuition Centre, we believe every student deserves the opportunity to excel. Our experienced educators provide tailored guidance in a nurturing environment, helping students build confidence, master key concepts, and achieve outstanding results. From Secondary to JC levels, we are dedicated to quality teaching and academic excellence.</p>
     </div>
   </section>
 
   <!-- Why Choose Us -->
   <section class="py-20">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl md:text-4xl font-bold text-brand-navy text-center mb-14">Why Choose Us</h2>
+      <h2 class="text-3xl md:text-4xl font-bold text-brand-dark text-center mb-14">Why Choose Us</h2>
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-        <div class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
-          <div class="w-16 h-16 bg-brand-pink/10 rounded-full flex items-center justify-center mx-auto mb-5">
-            <svg class="w-8 h-8 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <div class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
+          <div class="w-16 h-16 bg-brand-red/10 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
           </div>
-          <h3 class="text-xl font-bold text-brand-navy mb-3">Small Class Sizes</h3>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">Small Class Sizes</h3>
           <p class="text-gray-600">Intimate classes of up to 8 students ensure every learner receives individual attention and support.</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
-          <div class="w-16 h-16 bg-brand-pink/10 rounded-full flex items-center justify-center mx-auto mb-5">
-            <svg class="w-8 h-8 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+        <div class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
+          <div class="w-16 h-16 bg-brand-red/10 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
           </div>
-          <h3 class="text-xl font-bold text-brand-navy mb-3">Experienced Tutors</h3>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">Experienced Tutors</h3>
           <p class="text-gray-600">Our dedicated educators bring years of teaching experience and a passion for helping students succeed.</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
-          <div class="w-16 h-16 bg-brand-pink/10 rounded-full flex items-center justify-center mx-auto mb-5">
-            <svg class="w-8 h-8 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+        <div class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
+          <div class="w-16 h-16 bg-brand-red/10 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
           </div>
-          <h3 class="text-xl font-bold text-brand-navy mb-3">Proven Results</h3>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">Proven Results</h3>
           <p class="text-gray-600">A strong track record of students achieving significant grade improvements and exam success.</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
-          <div class="w-16 h-16 bg-brand-pink/10 rounded-full flex items-center justify-center mx-auto mb-5">
-            <svg class="w-8 h-8 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        <div class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
+          <div class="w-16 h-16 bg-brand-red/10 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
           </div>
-          <h3 class="text-xl font-bold text-brand-navy mb-3">Personalised Attention</h3>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">Personalised Attention</h3>
           <p class="text-gray-600">Customised learning plans tailored to each student's strengths, weaknesses, and academic goals.</p>
         </div>
       </div>
@@ -130,23 +129,23 @@
   </section>
 
   <!-- Statistics -->
-  <section class="py-20 bg-brand-navy">
+  <section class="py-20 bg-brand-dark">
     <div class="max-w-7xl mx-auto px-6">
       <div class="grid md:grid-cols-4 gap-8 text-center">
         <div>
-          <div class="text-5xl font-bold text-brand-pink mb-2">95%</div>
+          <div class="text-5xl font-bold text-brand-red mb-2">95%</div>
           <p class="text-white/70 text-lg">Pass Rate</p>
         </div>
         <div>
-          <div class="text-5xl font-bold text-brand-pink mb-2">500+</div>
+          <div class="text-5xl font-bold text-brand-red mb-2">500+</div>
           <p class="text-white/70 text-lg">Students Taught</p>
         </div>
         <div>
-          <div class="text-5xl font-bold text-brand-pink mb-2">10+</div>
+          <div class="text-5xl font-bold text-brand-red mb-2">10+</div>
           <p class="text-white/70 text-lg">Years of Experience</p>
         </div>
         <div>
-          <div class="text-5xl font-bold text-brand-pink mb-2">4.9</div>
+          <div class="text-5xl font-bold text-brand-red mb-2">4.9</div>
           <p class="text-white/70 text-lg">Parent Satisfaction</p>
         </div>
       </div>
@@ -156,28 +155,28 @@
   <!-- Programmes Preview -->
   <section class="py-20 bg-gray-50">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl md:text-4xl font-bold text-brand-navy text-center mb-6">Our Programmes</h2>
+      <h2 class="text-3xl md:text-4xl font-bold text-brand-dark text-center mb-6">Our Programmes</h2>
       <p class="text-center text-gray-600 mb-14 max-w-2xl mx-auto">Comprehensive academic programmes designed to build strong foundations and prepare students for national examinations.</p>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <a href="programmes.html" class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 block">
-          <div class="w-12 h-12 bg-brand-blue/10 rounded-lg flex items-center justify-center mb-5">
-            <span class="text-brand-blue font-bold text-lg">S1-2</span>
+        <a href="programmes.html" class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 block">
+          <div class="w-12 h-12 bg-brand-red/10 rounded-lg flex items-center justify-center mb-5">
+            <span class="text-brand-red font-bold text-lg">S1-2</span>
           </div>
-          <h3 class="text-xl font-bold text-brand-navy mb-3">Lower Secondary</h3>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">Lower Secondary</h3>
           <p class="text-gray-600">Build a solid academic foundation in Mathematics, Science, and English for Secondary 1-2 students.</p>
         </a>
-        <a href="programmes.html" class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 block">
-          <div class="w-12 h-12 bg-brand-blue/10 rounded-lg flex items-center justify-center mb-5">
-            <span class="text-brand-blue font-bold text-lg">S3-4</span>
+        <a href="programmes.html" class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 block">
+          <div class="w-12 h-12 bg-brand-red/10 rounded-lg flex items-center justify-center mb-5">
+            <span class="text-brand-red font-bold text-lg">S3-4</span>
           </div>
-          <h3 class="text-xl font-bold text-brand-navy mb-3">Upper Secondary</h3>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">Upper Secondary</h3>
           <p class="text-gray-600">Intensive O-Level preparation with targeted practice and exam strategies for Secondary 3-4 students.</p>
         </a>
-        <a href="programmes.html" class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 block">
-          <div class="w-12 h-12 bg-brand-blue/10 rounded-lg flex items-center justify-center mb-5">
-            <span class="text-brand-blue font-bold text-lg">JC</span>
+        <a href="programmes.html" class="card-hover bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 block">
+          <div class="w-12 h-12 bg-brand-red/10 rounded-lg flex items-center justify-center mb-5">
+            <span class="text-brand-red font-bold text-lg">JC</span>
           </div>
-          <h3 class="text-xl font-bold text-brand-navy mb-3">Junior College</h3>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">Junior College</h3>
           <p class="text-gray-600">Expert guidance for A-Level subjects including H2 Mathematics, Physics, Chemistry, and General Paper.</p>
         </a>
       </div>
@@ -187,27 +186,27 @@
   <!-- Testimonials -->
   <section class="py-20">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl md:text-4xl font-bold text-brand-navy text-center mb-14">What Our Students Say</h2>
+      <h2 class="text-3xl md:text-4xl font-bold text-brand-dark text-center mb-14">What Our Students Say</h2>
       <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 relative">
-          <div class="text-6xl text-brand-pink/20 absolute top-4 left-6 leading-none">&ldquo;</div>
-          <p class="text-gray-600 leading-relaxed mb-6 relative z-10 pt-6">The tutors at Distinct Learning Centre really care about each student's progress. My grades improved from a C5 to an A2 in just two terms. The personalised attention made all the difference!</p>
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 relative">
+          <div class="text-6xl text-brand-red/20 absolute top-4 left-6 leading-none">&ldquo;</div>
+          <p class="text-gray-600 leading-relaxed mb-6 relative z-10 pt-6">The tutors at Dowell Tuition Centre truly care about every student's progress. My grades improved from a C5 to an A2 in just two terms. The small class sizes made all the difference!</p>
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-brand-blue flex items-center justify-center text-white font-bold text-sm">JT</div>
+            <div class="w-10 h-10 rounded-full bg-brand-red flex items-center justify-center text-white font-bold text-sm">WL</div>
             <div>
-              <p class="font-semibold text-brand-navy">Jun Ting</p>
-              <p class="text-sm text-gray-500">Sec 4, Bukit Panjang Govt. High</p>
+              <p class="font-semibold text-brand-dark">Wei Lin</p>
+              <p class="text-sm text-gray-500">Sec 4, Zhonghua Secondary</p>
             </div>
           </div>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 relative">
-          <div class="text-6xl text-brand-pink/20 absolute top-4 left-6 leading-none">&ldquo;</div>
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 relative">
+          <div class="text-6xl text-brand-red/20 absolute top-4 left-6 leading-none">&ldquo;</div>
           <p class="text-gray-600 leading-relaxed mb-6 relative z-10 pt-6">I was struggling with H2 Chemistry but the step-by-step approach here helped me understand concepts I'd been confused about for months. Highly recommend to any JC student!</p>
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-brand-pink flex items-center justify-center text-white font-bold text-sm">SR</div>
+            <div class="w-10 h-10 rounded-full bg-brand-red-dark flex items-center justify-center text-white font-bold text-sm">AR</div>
             <div>
-              <p class="font-semibold text-brand-navy">Sarah R.</p>
-              <p class="text-sm text-gray-500">JC2, Anderson Serangoon JC</p>
+              <p class="font-semibold text-brand-dark">Arjun R.</p>
+              <p class="text-sm text-gray-500">JC2, Tampines Meridian JC</p>
             </div>
           </div>
         </div>
@@ -216,26 +215,26 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-brand-navy-dark text-white">
+  <footer class="bg-brand-dark-dark text-white">
     <div class="max-w-7xl mx-auto px-6 py-14">
       <div class="grid md:grid-cols-3 gap-10">
         <div>
-          <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-16 rounded-md bg-white p-1 mb-4">
-          <p class="text-white/60 text-sm leading-relaxed">Empowering students to achieve academic excellence through personalised learning and dedicated mentorship.</p>
+          <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-16 rounded-md bg-white p-1 mb-4">
+          <p class="text-white/60 text-sm leading-relaxed">Quality and excellence in education — empowering students to reach their highest potential.</p>
         </div>
         <div>
           <h4 class="font-bold text-lg mb-4">Quick Links</h4>
           <ul class="space-y-2">
-            <li><a href="index.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Home</a></li>
-            <li><a href="about.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">About Us</a></li>
-            <li><a href="programmes.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Programmes</a></li>
-            <li><a href="contact.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a></li>
+            <li><a href="index.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Home</a></li>
+            <li><a href="about.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">About Us</a></li>
+            <li><a href="programmes.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Programmes</a></li>
+            <li><a href="contact.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h4 class="font-bold text-lg mb-4">Contact</h4>
           <ul class="space-y-2 text-white/70 text-sm">
-            <li>Email: distinctsc@gmail.com</li>
+            <li>Email: ask.dowell@gmail.com</li>
             <li>Phone: +65 9123 4567</li>
             <li>Mon – Fri: 2:00 PM – 9:30 PM</li>
             <li>Sat – Sun: 9:00 AM – 6:00 PM</li>
@@ -243,7 +242,7 @@
         </div>
       </div>
       <div class="border-t border-white/10 mt-10 pt-8 text-center text-white/40 text-sm">
-        &copy; 2025 Distinct Learning Centre. All rights reserved.
+        &copy; 2025 Dowell Tuition Centre. All rights reserved.
       </div>
     </div>
   </footer>

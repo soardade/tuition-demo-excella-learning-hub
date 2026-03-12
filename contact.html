@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us — Distinct Learning Centre</title>
+  <title>Contact Us — Dowell Tuition Centre</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -11,15 +11,14 @@
         extend: {
           colors: {
             brand: {
-              pink: '#E91E7B',
-              'pink-light': '#F472A8',
-              'pink-dark': '#C4165F',
-              blue: '#0077C0',
-              'blue-light': '#3399D6',
-              'blue-dark': '#005A94',
-              navy: '#1B2A5B',
-              'navy-light': '#2A3F7E',
-              'navy-dark': '#111B3E',
+              red: '#C41E2A',
+              'red-light': '#E8505A',
+              'red-dark': '#8B1520',
+              dark: '#1C1C2E',
+              'dark-light': '#2A2A42',
+              'dark-dark': '#121220',
+              cream: '#FEF2F2',
+              gold: '#D4942A',
             }
           },
           fontFamily: {
@@ -37,31 +36,31 @@
     body { font-family: 'Roboto', system-ui, sans-serif; }
     h1, h2, h3, h4, h5 { font-family: Georgia, serif; }
     .btn-primary {
-      background-color: #E91E7B;
+      background-color: #C41E2A;
       transition: transform 0.2s, opacity 0.2s;
     }
     .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
     .btn-primary:active { transform: translateY(0); }
-    .btn-primary:focus-visible { outline: 3px solid #F472A8; outline-offset: 2px; }
+    .btn-primary:focus-visible { outline: 3px solid #E8505A; outline-offset: 2px; }
   </style>
 </head>
 <body class="bg-white text-gray-800 font-body">
 
   <!-- Nav -->
-  <nav class="bg-brand-navy sticky top-0 z-50 shadow-lg">
+  <nav class="bg-brand-dark sticky top-0 z-50 shadow-lg">
     <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-14 rounded-md bg-white p-1">
+        <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-14 rounded-md bg-white p-1">
       </a>
       <div class="hidden md:flex items-center gap-8">
-        <a href="index.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Home</a>
-        <a href="about.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">About Us</a>
-        <a href="programmes.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Programmes</a>
-        <a href="contact.html" class="text-white font-medium hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a>
+        <a href="index.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Home</a>
+        <a href="about.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">About Us</a>
+        <a href="programmes.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Programmes</a>
+        <a href="contact.html" class="text-white font-medium hover:text-brand-red-light transition-opacity duration-200">Contact Us</a>
       </div>
-      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-pink" aria-label="Menu">&#9776;</button>
+      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-red" aria-label="Menu">&#9776;</button>
     </div>
-    <div id="mobile-menu" class="hidden md:hidden bg-brand-navy-dark px-6 pb-4">
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-dark-dark px-6 pb-4">
       <a href="index.html" class="block py-2 text-white/80">Home</a>
       <a href="about.html" class="block py-2 text-white/80">About Us</a>
       <a href="programmes.html" class="block py-2 text-white/80">Programmes</a>
@@ -70,7 +69,7 @@
   </nav>
 
   <!-- Hero Banner -->
-  <section class="bg-gradient-to-br from-brand-navy via-brand-navy-dark to-brand-blue py-20">
+  <section class="bg-gradient-to-br from-brand-dark via-brand-dark-dark to-brand-dark-light py-20">
     <div class="max-w-7xl mx-auto px-6 text-center">
       <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Contact Us</h1>
       <p class="text-white/70 text-lg">We'd love to hear from you. Reach out to learn more about our programmes.</p>
@@ -84,41 +83,41 @@
 
         <!-- Contact Details -->
         <div class="lg:col-span-2">
-          <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-8">Get in Touch</h2>
+          <h2 class="text-2xl md:text-3xl font-bold text-brand-dark mb-8">Get in Touch</h2>
           <div class="space-y-6">
             <div class="flex items-start gap-4">
-              <div class="w-12 h-12 bg-brand-pink/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                <svg class="w-6 h-6 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <div class="w-12 h-12 bg-brand-red/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
               </div>
               <div>
-                <h3 class="font-semibold text-brand-navy mb-1">Address</h3>
-                <p class="text-gray-600 text-sm">Blk 123 Bukit Batok Street 11<br>#01-456, Singapore 650123</p>
+                <h3 class="font-semibold text-brand-dark mb-1">Address</h3>
+                <p class="text-gray-600 text-sm">Blk 201 Tampines Street 21<br>#01-123, Singapore 520201</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
-              <div class="w-12 h-12 bg-brand-pink/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                <svg class="w-6 h-6 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <div class="w-12 h-12 bg-brand-red/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
               </div>
               <div>
-                <h3 class="font-semibold text-brand-navy mb-1">Phone</h3>
+                <h3 class="font-semibold text-brand-dark mb-1">Phone</h3>
                 <p class="text-gray-600 text-sm">+65 9123 4567</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
-              <div class="w-12 h-12 bg-brand-pink/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                <svg class="w-6 h-6 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <div class="w-12 h-12 bg-brand-red/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
               </div>
               <div>
-                <h3 class="font-semibold text-brand-navy mb-1">Email</h3>
-                <p class="text-gray-600 text-sm">distinctsc@gmail.com</p>
+                <h3 class="font-semibold text-brand-dark mb-1">Email</h3>
+                <p class="text-gray-600 text-sm">ask.dowell@gmail.com</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
-              <div class="w-12 h-12 bg-brand-pink/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                <svg class="w-6 h-6 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <div class="w-12 h-12 bg-brand-red/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
               </div>
               <div>
-                <h3 class="font-semibold text-brand-navy mb-1">Operating Hours</h3>
+                <h3 class="font-semibold text-brand-dark mb-1">Operating Hours</h3>
                 <p class="text-gray-600 text-sm">Mon – Fri: 2:00 PM – 9:30 PM<br>Sat – Sun: 9:00 AM – 6:00 PM</p>
               </div>
             </div>
@@ -128,22 +127,22 @@
         <!-- Enquiry Form -->
         <div class="lg:col-span-3">
           <div class="bg-gray-50 rounded-xl p-8 md:p-10 border border-gray-100">
-            <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-8">General Enquiry</h2>
+            <h2 class="text-2xl md:text-3xl font-bold text-brand-dark mb-8">General Enquiry</h2>
             <form class="space-y-5" onsubmit="event.preventDefault(); alert('Thank you for your enquiry! We will get back to you shortly.');">
               <div class="grid md:grid-cols-2 gap-5">
                 <div>
-                  <label class="block text-sm font-medium text-brand-navy mb-1.5">Student Name <span class="text-brand-pink">*</span></label>
-                  <input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-opacity duration-200 text-sm" placeholder="Enter student name">
+                  <label class="block text-sm font-medium text-brand-dark mb-1.5">Student Name <span class="text-brand-red">*</span></label>
+                  <input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-red focus:ring-2 focus:ring-brand-red/20 outline-none transition-opacity duration-200 text-sm" placeholder="Enter student name">
                 </div>
                 <div>
-                  <label class="block text-sm font-medium text-brand-navy mb-1.5">School</label>
-                  <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-opacity duration-200 text-sm" placeholder="Current school">
+                  <label class="block text-sm font-medium text-brand-dark mb-1.5">School</label>
+                  <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-red focus:ring-2 focus:ring-brand-red/20 outline-none transition-opacity duration-200 text-sm" placeholder="Current school">
                 </div>
               </div>
               <div class="grid md:grid-cols-2 gap-5">
                 <div>
-                  <label class="block text-sm font-medium text-brand-navy mb-1.5">Level</label>
-                  <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-opacity duration-200 text-sm bg-white">
+                  <label class="block text-sm font-medium text-brand-dark mb-1.5">Level</label>
+                  <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-red focus:ring-2 focus:ring-brand-red/20 outline-none transition-opacity duration-200 text-sm bg-white">
                     <option value="">Select level</option>
                     <option>Sec 1</option>
                     <option>Sec 2</option>
@@ -154,23 +153,23 @@
                   </select>
                 </div>
                 <div>
-                  <label class="block text-sm font-medium text-brand-navy mb-1.5">Parent/Guardian Name</label>
-                  <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-opacity duration-200 text-sm" placeholder="Parent/guardian name">
+                  <label class="block text-sm font-medium text-brand-dark mb-1.5">Parent/Guardian Name</label>
+                  <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-red focus:ring-2 focus:ring-brand-red/20 outline-none transition-opacity duration-200 text-sm" placeholder="Parent/guardian name">
                 </div>
               </div>
               <div class="grid md:grid-cols-2 gap-5">
                 <div>
-                  <label class="block text-sm font-medium text-brand-navy mb-1.5">Contact Number <span class="text-brand-pink">*</span></label>
-                  <input type="tel" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-opacity duration-200 text-sm" placeholder="+65 XXXX XXXX">
+                  <label class="block text-sm font-medium text-brand-dark mb-1.5">Contact Number <span class="text-brand-red">*</span></label>
+                  <input type="tel" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-red focus:ring-2 focus:ring-brand-red/20 outline-none transition-opacity duration-200 text-sm" placeholder="+65 XXXX XXXX">
                 </div>
                 <div>
-                  <label class="block text-sm font-medium text-brand-navy mb-1.5">Email</label>
-                  <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-opacity duration-200 text-sm" placeholder="your@email.com">
+                  <label class="block text-sm font-medium text-brand-dark mb-1.5">Email</label>
+                  <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-red focus:ring-2 focus:ring-brand-red/20 outline-none transition-opacity duration-200 text-sm" placeholder="your@email.com">
                 </div>
               </div>
               <div>
-                <label class="block text-sm font-medium text-brand-navy mb-1.5">How did you hear about us?</label>
-                <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-opacity duration-200 text-sm bg-white">
+                <label class="block text-sm font-medium text-brand-dark mb-1.5">How did you hear about us?</label>
+                <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-red focus:ring-2 focus:ring-brand-red/20 outline-none transition-opacity duration-200 text-sm bg-white">
                   <option value="">Select an option</option>
                   <option>Google</option>
                   <option>Facebook</option>
@@ -180,10 +179,10 @@
                 </select>
               </div>
               <div>
-                <label class="block text-sm font-medium text-brand-navy mb-1.5">Message / How can we help? <span class="text-brand-pink">*</span></label>
-                <textarea required rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition-opacity duration-200 text-sm resize-none" placeholder="Tell us about your child's learning needs..."></textarea>
+                <label class="block text-sm font-medium text-brand-dark mb-1.5">Message / How can we help? <span class="text-brand-red">*</span></label>
+                <textarea required rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-red focus:ring-2 focus:ring-brand-red/20 outline-none transition-opacity duration-200 text-sm resize-none" placeholder="Tell us about your child's learning needs..."></textarea>
               </div>
-              <button type="submit" class="btn-primary w-full py-4 text-white font-semibold rounded-lg text-lg shadow-lg shadow-brand-pink/30">Submit Enquiry</button>
+              <button type="submit" class="btn-primary w-full py-4 text-white font-semibold rounded-lg text-lg shadow-lg shadow-brand-red/30">Submit Enquiry</button>
             </form>
           </div>
         </div>
@@ -192,26 +191,26 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-brand-navy-dark text-white">
+  <footer class="bg-brand-dark-dark text-white">
     <div class="max-w-7xl mx-auto px-6 py-14">
       <div class="grid md:grid-cols-3 gap-10">
         <div>
-          <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-16 rounded-md bg-white p-1 mb-4">
-          <p class="text-white/60 text-sm leading-relaxed">Empowering students to achieve academic excellence through personalised learning and dedicated mentorship.</p>
+          <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-16 rounded-md bg-white p-1 mb-4">
+          <p class="text-white/60 text-sm leading-relaxed">Quality and excellence in education — empowering students to reach their highest potential.</p>
         </div>
         <div>
           <h4 class="font-bold text-lg mb-4">Quick Links</h4>
           <ul class="space-y-2">
-            <li><a href="index.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Home</a></li>
-            <li><a href="about.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">About Us</a></li>
-            <li><a href="programmes.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Programmes</a></li>
-            <li><a href="contact.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a></li>
+            <li><a href="index.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Home</a></li>
+            <li><a href="about.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">About Us</a></li>
+            <li><a href="programmes.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Programmes</a></li>
+            <li><a href="contact.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h4 class="font-bold text-lg mb-4">Contact</h4>
           <ul class="space-y-2 text-white/70 text-sm">
-            <li>Email: distinctsc@gmail.com</li>
+            <li>Email: ask.dowell@gmail.com</li>
             <li>Phone: +65 9123 4567</li>
             <li>Mon – Fri: 2:00 PM – 9:30 PM</li>
             <li>Sat – Sun: 9:00 AM – 6:00 PM</li>
@@ -219,7 +218,7 @@
         </div>
       </div>
       <div class="border-t border-white/10 mt-10 pt-8 text-center text-white/40 text-sm">
-        &copy; 2025 Distinct Learning Centre. All rights reserved.
+        &copy; 2025 Dowell Tuition Centre. All rights reserved.
       </div>
     </div>
   </footer>

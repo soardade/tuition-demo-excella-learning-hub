@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us — Distinct Learning Centre</title>
+  <title>About Us — Dowell Tuition Centre</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -11,15 +11,14 @@
         extend: {
           colors: {
             brand: {
-              pink: '#E91E7B',
-              'pink-light': '#F472A8',
-              'pink-dark': '#C4165F',
-              blue: '#0077C0',
-              'blue-light': '#3399D6',
-              'blue-dark': '#005A94',
-              navy: '#1B2A5B',
-              'navy-light': '#2A3F7E',
-              'navy-dark': '#111B3E',
+              red: '#C41E2A',
+              'red-light': '#E8505A',
+              'red-dark': '#8B1520',
+              dark: '#1C1C2E',
+              'dark-light': '#2A2A42',
+              'dark-dark': '#121220',
+              cream: '#FEF2F2',
+              gold: '#D4942A',
             }
           },
           fontFamily: {
@@ -43,20 +42,20 @@
 <body class="bg-white text-gray-800 font-body">
 
   <!-- Nav -->
-  <nav class="bg-brand-navy sticky top-0 z-50 shadow-lg">
+  <nav class="bg-brand-dark sticky top-0 z-50 shadow-lg">
     <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-14 rounded-md bg-white p-1">
+        <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-14 rounded-md bg-white p-1">
       </a>
       <div class="hidden md:flex items-center gap-8">
-        <a href="index.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Home</a>
-        <a href="about.html" class="text-white font-medium hover:text-brand-pink-light transition-opacity duration-200">About Us</a>
-        <a href="programmes.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Programmes</a>
-        <a href="contact.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a>
+        <a href="index.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Home</a>
+        <a href="about.html" class="text-white font-medium hover:text-brand-red-light transition-opacity duration-200">About Us</a>
+        <a href="programmes.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Programmes</a>
+        <a href="contact.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Contact Us</a>
       </div>
-      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-pink" aria-label="Menu">&#9776;</button>
+      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-red" aria-label="Menu">&#9776;</button>
     </div>
-    <div id="mobile-menu" class="hidden md:hidden bg-brand-navy-dark px-6 pb-4">
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-dark-dark px-6 pb-4">
       <a href="index.html" class="block py-2 text-white/80">Home</a>
       <a href="about.html" class="block py-2 text-white font-medium">About Us</a>
       <a href="programmes.html" class="block py-2 text-white/80">Programmes</a>
@@ -65,10 +64,10 @@
   </nav>
 
   <!-- Hero Banner -->
-  <section class="bg-gradient-to-br from-brand-navy via-brand-navy-dark to-brand-blue py-20">
+  <section class="bg-gradient-to-br from-brand-dark via-brand-dark-dark to-brand-dark-light py-20">
     <div class="max-w-7xl mx-auto px-6 text-center">
       <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">About Us</h1>
-      <p class="text-white/70 text-lg">Discover our story, our mission, and the people behind Distinct Learning Centre.</p>
+      <p class="text-white/70 text-lg">Discover our story, our mission, and the people behind Dowell Tuition Centre.</p>
     </div>
   </section>
 
@@ -77,13 +76,13 @@
     <div class="max-w-7xl mx-auto px-6">
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div>
-          <img src="https://placehold.co/500x600/1B2A5B/ffffff?text=Our+Founder" alt="Founder" class="rounded-xl shadow-lg shadow-brand-navy/10 w-full">
+          <img src="https://placehold.co/500x600/1C1C2E/ffffff?text=Our+Founder" alt="Founder" class="rounded-xl shadow-lg shadow-brand-dark/10 w-full">
         </div>
         <div>
-          <h2 class="text-3xl md:text-4xl font-bold text-brand-navy mb-6">Founder's Message</h2>
-          <p class="text-gray-600 leading-relaxed mb-4">When I founded Distinct Learning Centre, I had a simple vision: to create a learning environment where every student feels seen, heard, and empowered to reach their full potential.</p>
-          <p class="text-gray-600 leading-relaxed mb-4">Having spent years in education, I saw firsthand how the right guidance at the right time can transform a student's academic journey. Too many bright minds were falling through the cracks of large classrooms, and I wanted to change that.</p>
-          <p class="text-gray-600 leading-relaxed">Today, Distinct Learning Centre stands as a testament to that mission — a place where quality education meets genuine care. Our team of passionate educators works tirelessly to ensure that every student who walks through our doors leaves with greater confidence, deeper understanding, and the tools they need to excel.</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-6">Founder's Message</h2>
+          <p class="text-gray-600 leading-relaxed mb-4">When I founded Dowell Tuition Centre, I had a clear mission: to provide quality education that truly makes a difference in every student's life. Our motto — Quality and Excellence — is not just a slogan; it is the standard we hold ourselves to every day.</p>
+          <p class="text-gray-600 leading-relaxed mb-4">Having spent years in education, I witnessed how the right guidance at the right time can transform a student's academic journey. Too many capable students were being left behind in overcrowded classrooms, and I was determined to change that.</p>
+          <p class="text-gray-600 leading-relaxed">Today, Dowell Tuition Centre stands as a place where dedicated educators and eager learners come together. We are committed to helping every student build confidence, master essential concepts, and achieve the results they deserve.</p>
         </div>
       </div>
     </div>
@@ -92,34 +91,34 @@
   <!-- Our Methodology -->
   <section class="py-20 bg-gray-50">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl md:text-4xl font-bold text-brand-navy text-center mb-14">Our Methodology</h2>
+      <h2 class="text-3xl md:text-4xl font-bold text-brand-dark text-center mb-14">Our Methodology</h2>
       <div class="grid md:grid-cols-4 gap-8">
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
-          <div class="w-14 h-14 bg-brand-pink rounded-full flex items-center justify-center mx-auto mb-5">
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
+          <div class="w-14 h-14 bg-brand-red rounded-full flex items-center justify-center mx-auto mb-5">
             <span class="text-white font-bold text-xl">1</span>
           </div>
-          <h3 class="text-lg font-bold text-brand-navy mb-3">Assess</h3>
+          <h3 class="text-lg font-bold text-brand-dark mb-3">Assess</h3>
           <p class="text-gray-600 text-sm">We begin by identifying each student's strengths, weaknesses, and learning style through diagnostic assessments.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
-          <div class="w-14 h-14 bg-brand-pink rounded-full flex items-center justify-center mx-auto mb-5">
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
+          <div class="w-14 h-14 bg-brand-red rounded-full flex items-center justify-center mx-auto mb-5">
             <span class="text-white font-bold text-xl">2</span>
           </div>
-          <h3 class="text-lg font-bold text-brand-navy mb-3">Plan</h3>
+          <h3 class="text-lg font-bold text-brand-dark mb-3">Plan</h3>
           <p class="text-gray-600 text-sm">A customised learning plan is developed, targeting specific areas for improvement aligned to the school syllabus.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
-          <div class="w-14 h-14 bg-brand-pink rounded-full flex items-center justify-center mx-auto mb-5">
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
+          <div class="w-14 h-14 bg-brand-red rounded-full flex items-center justify-center mx-auto mb-5">
             <span class="text-white font-bold text-xl">3</span>
           </div>
-          <h3 class="text-lg font-bold text-brand-navy mb-3">Teach</h3>
+          <h3 class="text-lg font-bold text-brand-dark mb-3">Teach</h3>
           <p class="text-gray-600 text-sm">Our tutors deliver engaging lessons in small groups, using proven teaching techniques and real exam questions.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-navy/8 border border-gray-100 text-center">
-          <div class="w-14 h-14 bg-brand-pink rounded-full flex items-center justify-center mx-auto mb-5">
+        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
+          <div class="w-14 h-14 bg-brand-red rounded-full flex items-center justify-center mx-auto mb-5">
             <span class="text-white font-bold text-xl">4</span>
           </div>
-          <h3 class="text-lg font-bold text-brand-navy mb-3">Review</h3>
+          <h3 class="text-lg font-bold text-brand-dark mb-3">Review</h3>
           <p class="text-gray-600 text-sm">Regular progress reviews and parent updates ensure students stay on track and continuously improve.</p>
         </div>
       </div>
@@ -129,29 +128,29 @@
   <!-- Teaching Team -->
   <section class="py-20">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl md:text-4xl font-bold text-brand-navy text-center mb-14">Our Teaching Team</h2>
+      <h2 class="text-3xl md:text-4xl font-bold text-brand-dark text-center mb-14">Our Teaching Team</h2>
       <div class="grid md:grid-cols-3 gap-8">
-        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <img src="https://placehold.co/400x350/0077C0/ffffff?text=Mr+Lim" alt="Mr Lim" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <img src="https://placehold.co/400x350/C41E2A/ffffff?text=Mr+Tan" alt="Mr Tan" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-xl font-bold text-brand-navy mb-1">Mr Daniel Lim</h3>
-            <p class="text-brand-pink font-medium text-sm mb-3">Mathematics</p>
+            <h3 class="text-xl font-bold text-brand-dark mb-1">Mr Kevin Tan</h3>
+            <p class="text-brand-red font-medium text-sm mb-3">Mathematics</p>
             <p class="text-gray-600 text-sm">NIE-trained educator with over 12 years of experience teaching O-Level and A-Level Mathematics. Passionate about making complex concepts accessible.</p>
           </div>
         </div>
-        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <img src="https://placehold.co/400x350/E91E7B/ffffff?text=Ms+Chen" alt="Ms Chen" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <img src="https://placehold.co/400x350/8B1520/ffffff?text=Ms+Ng" alt="Ms Ng" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-xl font-bold text-brand-navy mb-1">Ms Rachel Chen</h3>
-            <p class="text-brand-pink font-medium text-sm mb-3">Science</p>
+            <h3 class="text-xl font-bold text-brand-dark mb-1">Ms Jessica Ng</h3>
+            <p class="text-brand-red font-medium text-sm mb-3">Science</p>
             <p class="text-gray-600 text-sm">NUS Science graduate with 8 years of tutoring experience. Specialises in Physics and Chemistry with a hands-on experimental approach.</p>
           </div>
         </div>
-        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <img src="https://placehold.co/400x350/1B2A5B/ffffff?text=Ms+Tan" alt="Ms Tan" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <img src="https://placehold.co/400x350/1C1C2E/ffffff?text=Mr+Lee" alt="Mr Lee" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-xl font-bold text-brand-navy mb-1">Ms Amanda Tan</h3>
-            <p class="text-brand-pink font-medium text-sm mb-3">English &amp; GP</p>
+            <h3 class="text-xl font-bold text-brand-dark mb-1">Mr David Lee</h3>
+            <p class="text-brand-red font-medium text-sm mb-3">English &amp; GP</p>
             <p class="text-gray-600 text-sm">Former MOE English teacher with a Master's in Education. Expert in essay writing, comprehension strategies, and General Paper preparation.</p>
           </div>
         </div>
@@ -160,26 +159,26 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-brand-navy-dark text-white">
+  <footer class="bg-brand-dark-dark text-white">
     <div class="max-w-7xl mx-auto px-6 py-14">
       <div class="grid md:grid-cols-3 gap-10">
         <div>
-          <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-16 rounded-md bg-white p-1 mb-4">
-          <p class="text-white/60 text-sm leading-relaxed">Empowering students to achieve academic excellence through personalised learning and dedicated mentorship.</p>
+          <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-16 rounded-md bg-white p-1 mb-4">
+          <p class="text-white/60 text-sm leading-relaxed">Quality and excellence in education — empowering students to reach their highest potential.</p>
         </div>
         <div>
           <h4 class="font-bold text-lg mb-4">Quick Links</h4>
           <ul class="space-y-2">
-            <li><a href="index.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Home</a></li>
-            <li><a href="about.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">About Us</a></li>
-            <li><a href="programmes.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Programmes</a></li>
-            <li><a href="contact.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a></li>
+            <li><a href="index.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Home</a></li>
+            <li><a href="about.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">About Us</a></li>
+            <li><a href="programmes.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Programmes</a></li>
+            <li><a href="contact.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h4 class="font-bold text-lg mb-4">Contact</h4>
           <ul class="space-y-2 text-white/70 text-sm">
-            <li>Email: distinctsc@gmail.com</li>
+            <li>Email: ask.dowell@gmail.com</li>
             <li>Phone: +65 9123 4567</li>
             <li>Mon – Fri: 2:00 PM – 9:30 PM</li>
             <li>Sat – Sun: 9:00 AM – 6:00 PM</li>
@@ -187,7 +186,7 @@
         </div>
       </div>
       <div class="border-t border-white/10 mt-10 pt-8 text-center text-white/40 text-sm">
-        &copy; 2025 Distinct Learning Centre. All rights reserved.
+        &copy; 2025 Dowell Tuition Centre. All rights reserved.
       </div>
     </div>
   </footer>

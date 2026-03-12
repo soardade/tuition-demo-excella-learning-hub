@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Programmes — Distinct Learning Centre</title>
+  <title>Programmes — Dowell Tuition Centre</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -11,15 +11,14 @@
         extend: {
           colors: {
             brand: {
-              pink: '#E91E7B',
-              'pink-light': '#F472A8',
-              'pink-dark': '#C4165F',
-              blue: '#0077C0',
-              'blue-light': '#3399D6',
-              'blue-dark': '#005A94',
-              navy: '#1B2A5B',
-              'navy-light': '#2A3F7E',
-              'navy-dark': '#111B3E',
+              red: '#C41E2A',
+              'red-light': '#E8505A',
+              'red-dark': '#8B1520',
+              dark: '#1C1C2E',
+              'dark-light': '#2A2A42',
+              'dark-dark': '#121220',
+              cream: '#FEF2F2',
+              gold: '#D4942A',
             }
           },
           fontFamily: {
@@ -43,20 +42,20 @@
 <body class="bg-white text-gray-800 font-body">
 
   <!-- Nav -->
-  <nav class="bg-brand-navy sticky top-0 z-50 shadow-lg">
+  <nav class="bg-brand-dark sticky top-0 z-50 shadow-lg">
     <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-14 rounded-md bg-white p-1">
+        <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-14 rounded-md bg-white p-1">
       </a>
       <div class="hidden md:flex items-center gap-8">
-        <a href="index.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Home</a>
-        <a href="about.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">About Us</a>
-        <a href="programmes.html" class="text-white font-medium hover:text-brand-pink-light transition-opacity duration-200">Programmes</a>
-        <a href="contact.html" class="text-white/80 hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a>
+        <a href="index.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Home</a>
+        <a href="about.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">About Us</a>
+        <a href="programmes.html" class="text-white font-medium hover:text-brand-red-light transition-opacity duration-200">Programmes</a>
+        <a href="contact.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Contact Us</a>
       </div>
-      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-pink" aria-label="Menu">&#9776;</button>
+      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-red" aria-label="Menu">&#9776;</button>
     </div>
-    <div id="mobile-menu" class="hidden md:hidden bg-brand-navy-dark px-6 pb-4">
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-dark-dark px-6 pb-4">
       <a href="index.html" class="block py-2 text-white/80">Home</a>
       <a href="about.html" class="block py-2 text-white/80">About Us</a>
       <a href="programmes.html" class="block py-2 text-white font-medium">Programmes</a>
@@ -65,7 +64,7 @@
   </nav>
 
   <!-- Hero Banner -->
-  <section class="bg-gradient-to-br from-brand-navy via-brand-navy-dark to-brand-blue py-20">
+  <section class="bg-gradient-to-br from-brand-dark via-brand-dark-dark to-brand-dark-light py-20">
     <div class="max-w-7xl mx-auto px-6 text-center">
       <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Our Programmes</h1>
       <p class="text-white/70 text-lg">Structured programmes from Secondary to JC, designed for exam success.</p>
@@ -75,25 +74,25 @@
   <!-- Secondary 1 -->
   <section class="py-16">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-8 flex items-center gap-3">
-        <span class="w-10 h-10 bg-brand-blue rounded-lg flex items-center justify-center text-white text-sm font-bold">S1</span>
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-dark mb-8 flex items-center gap-3">
+        <span class="w-10 h-10 bg-brand-red rounded-lg flex items-center justify-center text-white text-sm font-bold">S1</span>
         Secondary 1
       </h2>
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">Mathematics</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">Mathematics</h3>
           <p class="text-gray-600 text-sm mb-4">Foundation building in algebra, geometry, and number patterns. Aligned to the latest MOE syllabus.</p>
-          <p class="text-brand-pink font-medium text-sm">Sat 9:00 AM – 11:00 AM</p>
+          <p class="text-brand-red font-medium text-sm">Sat 9:00 AM – 11:00 AM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">Science</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">Science</h3>
           <p class="text-gray-600 text-sm mb-4">Integrated science covering Physics, Chemistry, and Biology fundamentals with practical applications.</p>
-          <p class="text-brand-pink font-medium text-sm">Sat 11:30 AM – 1:30 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sat 11:30 AM – 1:30 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">English</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">English</h3>
           <p class="text-gray-600 text-sm mb-4">Strengthening grammar, comprehension skills, and essay writing with structured practice and feedback.</p>
-          <p class="text-brand-pink font-medium text-sm">Sun 9:00 AM – 11:00 AM</p>
+          <p class="text-brand-red font-medium text-sm">Sun 9:00 AM – 11:00 AM</p>
         </div>
       </div>
     </div>
@@ -104,25 +103,25 @@
   <!-- Secondary 2 -->
   <section class="py-16">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-8 flex items-center gap-3">
-        <span class="w-10 h-10 bg-brand-blue rounded-lg flex items-center justify-center text-white text-sm font-bold">S2</span>
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-dark mb-8 flex items-center gap-3">
+        <span class="w-10 h-10 bg-brand-red rounded-lg flex items-center justify-center text-white text-sm font-bold">S2</span>
         Secondary 2
       </h2>
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">Mathematics</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">Mathematics</h3>
           <p class="text-gray-600 text-sm mb-4">Advanced algebra, equations, and data analysis. Preparation for streaming and upper secondary readiness.</p>
-          <p class="text-brand-pink font-medium text-sm">Sat 9:00 AM – 11:00 AM</p>
+          <p class="text-brand-red font-medium text-sm">Sat 9:00 AM – 11:00 AM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">Science</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">Science</h3>
           <p class="text-gray-600 text-sm mb-4">Deeper exploration of scientific concepts with emphasis on experimental skills and analytical thinking.</p>
-          <p class="text-brand-pink font-medium text-sm">Sat 11:30 AM – 1:30 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sat 11:30 AM – 1:30 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">English</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">English</h3>
           <p class="text-gray-600 text-sm mb-4">Building advanced writing skills, critical reading, and oral communication in preparation for upper secondary.</p>
-          <p class="text-brand-pink font-medium text-sm">Sun 9:00 AM – 11:00 AM</p>
+          <p class="text-brand-red font-medium text-sm">Sun 9:00 AM – 11:00 AM</p>
         </div>
       </div>
     </div>
@@ -133,25 +132,25 @@
   <!-- Secondary 3 -->
   <section class="py-16">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-8 flex items-center gap-3">
-        <span class="w-10 h-10 bg-brand-pink rounded-lg flex items-center justify-center text-white text-sm font-bold">S3</span>
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-dark mb-8 flex items-center gap-3">
+        <span class="w-10 h-10 bg-brand-red-dark rounded-lg flex items-center justify-center text-white text-sm font-bold">S3</span>
         Secondary 3
       </h2>
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">Mathematics</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">Mathematics</h3>
           <p class="text-gray-600 text-sm mb-4">O-Level syllabus introduction covering trigonometry, quadratic functions, and coordinate geometry.</p>
-          <p class="text-brand-pink font-medium text-sm">Fri 7:00 PM – 9:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Fri 7:00 PM – 9:00 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">Science</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">Science</h3>
           <p class="text-gray-600 text-sm mb-4">Pure and combined science tracks with focused content for Physics, Chemistry, and Biology.</p>
-          <p class="text-brand-pink font-medium text-sm">Sat 2:00 PM – 4:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sat 2:00 PM – 4:00 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">English</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">English</h3>
           <p class="text-gray-600 text-sm mb-4">O-Level English preparation with focus on situational writing, continuous writing, and comprehension techniques.</p>
-          <p class="text-brand-pink font-medium text-sm">Sun 11:30 AM – 1:30 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sun 11:30 AM – 1:30 PM</p>
         </div>
       </div>
     </div>
@@ -162,25 +161,25 @@
   <!-- Secondary 4 -->
   <section class="py-16">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-8 flex items-center gap-3">
-        <span class="w-10 h-10 bg-brand-pink rounded-lg flex items-center justify-center text-white text-sm font-bold">S4</span>
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-dark mb-8 flex items-center gap-3">
+        <span class="w-10 h-10 bg-brand-red-dark rounded-lg flex items-center justify-center text-white text-sm font-bold">S4</span>
         Secondary 4
       </h2>
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">Mathematics</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">Mathematics</h3>
           <p class="text-gray-600 text-sm mb-4">Intensive O-Level revision with topical drills, past-year papers, and exam strategies for A1/A2 results.</p>
-          <p class="text-brand-pink font-medium text-sm">Fri 7:00 PM – 9:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Fri 7:00 PM – 9:00 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">Science</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">Science</h3>
           <p class="text-gray-600 text-sm mb-4">Exam-focused preparation with intensive practice on common O-Level question types and practical skills.</p>
-          <p class="text-brand-pink font-medium text-sm">Sat 2:00 PM – 4:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sat 2:00 PM – 4:00 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">English</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">English</h3>
           <p class="text-gray-600 text-sm mb-4">Final-year O-Level English mastery with timed practice, model essays, and oral examination coaching.</p>
-          <p class="text-brand-pink font-medium text-sm">Sun 11:30 AM – 1:30 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sun 11:30 AM – 1:30 PM</p>
         </div>
       </div>
     </div>
@@ -191,30 +190,30 @@
   <!-- JC 1 -->
   <section class="py-16 bg-gray-50">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-8 flex items-center gap-3">
-        <span class="w-10 h-10 bg-brand-navy rounded-lg flex items-center justify-center text-white text-sm font-bold">J1</span>
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-dark mb-8 flex items-center gap-3">
+        <span class="w-10 h-10 bg-brand-dark rounded-lg flex items-center justify-center text-white text-sm font-bold">J1</span>
         JC 1
       </h2>
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">H2 Mathematics</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">H2 Mathematics</h3>
           <p class="text-gray-600 text-sm mb-4">Functions, sequences, calculus fundamentals, and vectors. Building a strong JC1 foundation for the A-Level syllabus.</p>
-          <p class="text-brand-pink font-medium text-sm">Wed 7:00 PM – 9:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Wed 7:00 PM – 9:00 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">H2 Physics</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">H2 Physics</h3>
           <p class="text-gray-600 text-sm mb-4">Mechanics, waves, and electricity. Concept mastery through worked examples and structured problem-solving.</p>
-          <p class="text-brand-pink font-medium text-sm">Thu 7:00 PM – 9:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Thu 7:00 PM – 9:00 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">H2 Chemistry</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">H2 Chemistry</h3>
           <p class="text-gray-600 text-sm mb-4">Atomic structure, chemical bonding, and organic chemistry. Rigorous practice with exam-style questions.</p>
-          <p class="text-brand-pink font-medium text-sm">Sat 4:30 PM – 6:30 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sat 4:30 PM – 6:30 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">General Paper</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">General Paper</h3>
           <p class="text-gray-600 text-sm mb-4">Essay writing skills, comprehension strategies, and current affairs analysis for confident GP performance.</p>
-          <p class="text-brand-pink font-medium text-sm">Sun 2:00 PM – 4:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sun 2:00 PM – 4:00 PM</p>
         </div>
       </div>
     </div>
@@ -223,65 +222,65 @@
   <!-- JC 2 -->
   <section class="py-16 bg-gray-50">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-8 flex items-center gap-3">
-        <span class="w-10 h-10 bg-brand-navy rounded-lg flex items-center justify-center text-white text-sm font-bold">J2</span>
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-dark mb-8 flex items-center gap-3">
+        <span class="w-10 h-10 bg-brand-dark rounded-lg flex items-center justify-center text-white text-sm font-bold">J2</span>
         JC 2
       </h2>
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">H2 Mathematics</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">H2 Mathematics</h3>
           <p class="text-gray-600 text-sm mb-4">A-Level intensive revision covering statistics, probability, and advanced calculus with past-year paper practice.</p>
-          <p class="text-brand-pink font-medium text-sm">Wed 7:00 PM – 9:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Wed 7:00 PM – 9:00 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">H2 Physics</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">H2 Physics</h3>
           <p class="text-gray-600 text-sm mb-4">Modern physics, electromagnetism, and nuclear physics. Comprehensive A-Level preparation and exam technique.</p>
-          <p class="text-brand-pink font-medium text-sm">Thu 7:00 PM – 9:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Thu 7:00 PM – 9:00 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">H2 Chemistry</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">H2 Chemistry</h3>
           <p class="text-gray-600 text-sm mb-4">Advanced organic chemistry, equilibria, and electrochemistry. Intensive drills for A-Level exam readiness.</p>
-          <p class="text-brand-pink font-medium text-sm">Sat 4:30 PM – 6:30 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sat 4:30 PM – 6:30 PM</p>
         </div>
-        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-navy/8 border border-gray-100">
-          <h3 class="text-lg font-bold text-brand-navy mb-2">General Paper</h3>
+        <div class="card-hover bg-white rounded-xl p-6 shadow-lg shadow-brand-dark/8 border border-gray-100">
+          <h3 class="text-lg font-bold text-brand-dark mb-2">General Paper</h3>
           <p class="text-gray-600 text-sm mb-4">Advanced essay structures, AQ mastery, and timed practice. Targeted preparation for A-Level GP distinction.</p>
-          <p class="text-brand-pink font-medium text-sm">Sun 2:00 PM – 4:00 PM</p>
+          <p class="text-brand-red font-medium text-sm">Sun 2:00 PM – 4:00 PM</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="py-16 bg-brand-navy text-center">
+  <section class="py-16 bg-brand-dark text-center">
     <div class="max-w-3xl mx-auto px-6">
       <h2 class="text-3xl font-bold text-white mb-4">Ready to Get Started?</h2>
       <p class="text-white/70 mb-8">Contact us today to find the right programme for your child.</p>
-      <a href="contact.html" class="inline-block px-10 py-4 bg-brand-pink text-white font-semibold rounded-lg text-lg shadow-lg shadow-brand-pink/30 hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-pink-light transition-opacity duration-200">Enquire Now</a>
+      <a href="contact.html" class="inline-block px-10 py-4 bg-brand-red text-white font-semibold rounded-lg text-lg shadow-lg shadow-brand-red/30 hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-red-light transition-opacity duration-200">Enquire Now</a>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="bg-brand-navy-dark text-white">
+  <footer class="bg-brand-dark-dark text-white">
     <div class="max-w-7xl mx-auto px-6 py-14">
       <div class="grid md:grid-cols-3 gap-10">
         <div>
-          <img src="brand_assets/logo.png" alt="Distinct Learning Centre" class="h-16 rounded-md bg-white p-1 mb-4">
-          <p class="text-white/60 text-sm leading-relaxed">Empowering students to achieve academic excellence through personalised learning and dedicated mentorship.</p>
+          <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-16 rounded-md bg-white p-1 mb-4">
+          <p class="text-white/60 text-sm leading-relaxed">Quality and excellence in education — empowering students to reach their highest potential.</p>
         </div>
         <div>
           <h4 class="font-bold text-lg mb-4">Quick Links</h4>
           <ul class="space-y-2">
-            <li><a href="index.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Home</a></li>
-            <li><a href="about.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">About Us</a></li>
-            <li><a href="programmes.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Programmes</a></li>
-            <li><a href="contact.html" class="text-white/70 hover:text-brand-pink-light transition-opacity duration-200">Contact Us</a></li>
+            <li><a href="index.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Home</a></li>
+            <li><a href="about.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">About Us</a></li>
+            <li><a href="programmes.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Programmes</a></li>
+            <li><a href="contact.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Contact Us</a></li>
           </ul>
         </div>
         <div>
           <h4 class="font-bold text-lg mb-4">Contact</h4>
           <ul class="space-y-2 text-white/70 text-sm">
-            <li>Email: distinctsc@gmail.com</li>
+            <li>Email: ask.dowell@gmail.com</li>
             <li>Phone: +65 9123 4567</li>
             <li>Mon – Fri: 2:00 PM – 9:30 PM</li>
             <li>Sat – Sun: 9:00 AM – 6:00 PM</li>
@@ -289,7 +288,7 @@
         </div>
       </div>
       <div class="border-t border-white/10 mt-10 pt-8 text-center text-white/40 text-sm">
-        &copy; 2025 Distinct Learning Centre. All rights reserved.
+        &copy; 2025 Dowell Tuition Centre. All rights reserved.
       </div>
     </div>
   </footer>
