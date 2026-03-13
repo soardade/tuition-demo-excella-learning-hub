@@ -3,190 +3,190 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dr Ng's Science Studio — Home</title>
+  <title>Eugene Toh Academy — Excellence in Economics Tuition</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1B6B7D', light: '#E8F4F6', dark: '#145662', darker: '#0E3D47' },
+            navy: { DEFAULT: '#1A2A3A', light: '#243B50' },
+            gold: { DEFAULT: '#D4953A', light: '#F5E6D0', dark: '#B87D2E' },
+            cream: '#F7F5F2',
+          },
+        },
+      },
+    };
+  </script>
   <style>
-    .font-heading { font-family: 'Playfair Display', Georgia, serif; }
-    .font-body { font-family: 'Inter', system-ui, sans-serif; }
-    .brand-navy { color: #1B3A5C; }
-    .bg-brand-navy { background-color: #1B3A5C; }
-    .brand-orange { color: #E8871E; }
-    .bg-brand-orange { background-color: #E8871E; }
-    .brand-gold { color: #F0C020; }
-    .bg-brand-gold { background-color: #F0C020; }
-    .bg-brand-light { background-color: #F0F4F8; }
-    .border-brand-orange { border-color: #E8871E; }
-    .shadow-brand { box-shadow: 0 4px 20px rgba(27, 58, 92, 0.12); }
-    .shadow-brand-hover { box-shadow: 0 8px 30px rgba(27, 58, 92, 0.2); }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; color: #4A5568; }
+    h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; }
+    .btn-gold { transition: transform 0.2s, opacity 0.2s; }
+    .btn-gold:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-gold:active { transform: translateY(0); }
+    .btn-gold:focus-visible { outline: 2px solid #D4953A; outline-offset: 2px; }
+    .card-hover { transition: transform 0.2s, opacity 0.2s; }
+    .card-hover:hover { transform: translateY(-4px); }
+    a:focus-visible { outline: 2px solid #1B6B7D; outline-offset: 2px; }
   </style>
 </head>
-<body class="font-body text-gray-800 bg-white">
+<body class="bg-cream">
 
-  <!-- Nav Bar -->
-  <nav class="bg-brand-navy sticky top-0 z-50">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+  <!-- Nav -->
+  <nav class="bg-navy sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Dr Ng's Science Studio" class="h-14 rounded-md">
-        <span class="text-white font-heading text-xl hidden sm:inline">Dr Ng's Science Studio</span>
+        <img src="brand_assets/logo.png" alt="Eugene Toh Academy" class="h-14 rounded-md">
+        <span class="text-white text-lg hidden sm:inline" style="font-family: 'Playfair Display', Georgia, serif;">Eugene Toh Academy</span>
       </a>
-      <div class="flex items-center gap-6">
-        <a href="index.html" class="text-white font-medium hover:text-[#F0C020] transition-colors duration-200">Home</a>
-        <a href="about.html" class="text-gray-300 hover:text-[#F0C020] transition-colors duration-200">About Us</a>
-        <a href="programmes.html" class="text-gray-300 hover:text-[#F0C020] transition-colors duration-200">Programmes</a>
-        <a href="contact.html" class="text-gray-300 hover:text-[#F0C020] transition-colors duration-200">Contact Us</a>
+      <div class="flex items-center gap-8 text-sm font-medium">
+        <a href="index.html" class="text-gold hover:opacity-80" style="transition: opacity 0.2s;">Home</a>
+        <a href="about.html" class="text-gray-300 hover:text-gold" style="transition: color 0.2s;">About Us</a>
+        <a href="programmes.html" class="text-gray-300 hover:text-gold" style="transition: color 0.2s;">Programmes</a>
+        <a href="contact.html" class="text-gray-300 hover:text-gold" style="transition: color 0.2s;">Contact Us</a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="bg-brand-navy relative overflow-hidden">
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-navy via-navy-light to-brand-dark text-white py-28 px-6 relative overflow-hidden">
     <div class="absolute inset-0 opacity-10">
-      <div class="absolute top-10 left-10 w-40 h-40 rounded-full bg-[#E8871E]"></div>
-      <div class="absolute bottom-10 right-20 w-60 h-60 rounded-full bg-[#F0C020]"></div>
-      <div class="absolute top-1/2 left-1/2 w-32 h-32 rounded-full bg-[#E8871E]"></div>
+      <div class="absolute top-10 left-10 w-40 h-40 rounded-full bg-brand"></div>
+      <div class="absolute bottom-10 right-20 w-60 h-60 rounded-full bg-gold"></div>
+      <div class="absolute top-1/2 left-2/3 w-32 h-32 rounded-full bg-brand"></div>
     </div>
-    <div class="max-w-6xl mx-auto px-4 py-24 md:py-32 text-center relative z-10">
-      <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl text-white mb-6 leading-tight">
-        Where Science Comes <span class="brand-gold">Alive</span>
-      </h1>
-      <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
-        Dr Ng's Science Studio makes learning science enjoyable through interactive lessons, hands-on experiments, and a curriculum designed for real understanding.
-      </p>
-      <a href="contact.html" class="inline-block bg-[#E8871E] text-white font-semibold px-8 py-4 rounded-lg text-lg hover:bg-[#d0780f] active:bg-[#b8690d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F0C020] transition-colors duration-200 transform hover:scale-[1.02] active:scale-[0.98]" style="transition-property: color, background-color, transform;">
-        Enquire Now
-      </a>
+    <div class="max-w-5xl mx-auto text-center relative z-10">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">Eugene Toh Academy</h1>
+      <p class="text-xl md:text-2xl font-light mb-4 text-brand-light">Where Economics Comes Alive</p>
+      <p class="text-lg max-w-2xl mx-auto mb-10 text-gray-300">Singapore's trusted economics tuition centre — helping students master concepts, ace exams, and develop real-world economic thinking.</p>
+      <a href="contact.html" class="btn-gold inline-block bg-gold text-navy font-semibold px-8 py-4 rounded-lg text-lg shadow-lg" style="box-shadow: 0 4px 20px rgba(212,149,58,0.25);">Enrol Today</a>
     </div>
   </section>
 
   <!-- Introduction -->
-  <section class="bg-white py-20">
-    <div class="max-w-4xl mx-auto px-4 text-center">
-      <h2 class="font-heading text-3xl md:text-4xl brand-navy mb-6">Learning : Designed</h2>
-      <p class="text-gray-600 text-lg leading-relaxed">
-        At Dr Ng's Science Studio, we believe every student can excel in science with the right guidance. Our experienced team of educators uses a structured, interactive approach that builds deep conceptual understanding — not just exam technique. From Secondary to JC level, we help students develop genuine scientific thinking skills that last a lifetime.
-      </p>
+  <section class="py-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl text-navy font-semibold mb-6">Nurturing the Next Generation of Economic Thinkers</h2>
+      <p class="text-lg leading-relaxed">Founded by Eugene Toh, our academy specialises in making economics accessible, engaging, and exam-ready. With a team of passionate educators and a proven methodology, we've helped hundreds of students transform their understanding of economics — from struggling with essay structure to confidently tackling case studies and data response questions.</p>
     </div>
   </section>
 
   <!-- Why Choose Us -->
-  <section class="bg-brand-light py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="font-heading text-3xl md:text-4xl brand-navy text-center mb-14">Why Choose Us</h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-        <div class="bg-white rounded-xl p-8 shadow-brand hover:shadow-brand-hover" style="transition-property: box-shadow, transform; transition-duration: 200ms;">
-          <div class="w-16 h-16 bg-[#1B3A5C] rounded-xl flex items-center justify-center mb-5">
-            <svg class="w-8 h-8 text-[#F0C020]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/></svg>
+  <section class="bg-white py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl text-navy font-semibold text-center mb-14">Why Choose Us</h2>
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-14 h-14 mx-auto mb-5 bg-brand-light rounded-full flex items-center justify-center">
+            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
           </div>
-          <h3 class="font-heading text-xl brand-navy mb-3">Small Class Sizes</h3>
-          <p class="text-gray-600 leading-relaxed">Maximum 8 students per class ensures personalised attention and meaningful interaction with every student.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Small Class Sizes</h3>
+          <p class="text-sm leading-relaxed">Maximum 8 students per class for personalised attention and active participation.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-brand hover:shadow-brand-hover" style="transition-property: box-shadow, transform; transition-duration: 200ms;">
-          <div class="w-16 h-16 bg-[#1B3A5C] rounded-xl flex items-center justify-center mb-5">
-            <svg class="w-8 h-8 text-[#F0C020]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-14 h-14 mx-auto mb-5 bg-brand-light rounded-full flex items-center justify-center">
+            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
           </div>
-          <h3 class="font-heading text-xl brand-navy mb-3">Expert Educators</h3>
-          <p class="text-gray-600 leading-relaxed">Our tutors hold advanced degrees in the sciences and bring years of classroom and research experience.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Economics Specialists</h3>
+          <p class="text-sm leading-relaxed">Our tutors are dedicated economics educators with deep expertise in the A-Level and O-Level syllabus.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-brand hover:shadow-brand-hover" style="transition-property: box-shadow, transform; transition-duration: 200ms;">
-          <div class="w-16 h-16 bg-[#1B3A5C] rounded-xl flex items-center justify-center mb-5">
-            <svg class="w-8 h-8 text-[#F0C020]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-14 h-14 mx-auto mb-5 bg-brand-light rounded-full flex items-center justify-center">
+            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
           </div>
-          <h3 class="font-heading text-xl brand-navy mb-3">Hands-On Learning</h3>
-          <p class="text-gray-600 leading-relaxed">Interactive experiments and demonstrations bring scientific concepts to life, making complex topics intuitive.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Proven Results</h3>
+          <p class="text-sm leading-relaxed">Over 90% of our students achieve A or B grades for their economics examinations.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-brand hover:shadow-brand-hover" style="transition-property: box-shadow, transform; transition-duration: 200ms;">
-          <div class="w-16 h-16 bg-[#1B3A5C] rounded-xl flex items-center justify-center mb-5">
-            <svg class="w-8 h-8 text-[#F0C020]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-14 h-14 mx-auto mb-5 bg-brand-light rounded-full flex items-center justify-center">
+            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
           </div>
-          <h3 class="font-heading text-xl brand-navy mb-3">Proven Results</h3>
-          <p class="text-gray-600 leading-relaxed">Consistent track record of students achieving A's and significant grade improvements in national examinations.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Curated Resources</h3>
+          <p class="text-sm leading-relaxed">Comprehensive notes, model essays, and practice papers crafted by our teaching team.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Statistics -->
-  <section class="bg-brand-navy py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-        <div>
-          <div class="font-heading text-4xl md:text-5xl brand-gold mb-2">95%</div>
-          <p class="text-gray-300 text-sm md:text-base">Pass Rate</p>
-        </div>
-        <div>
-          <div class="font-heading text-4xl md:text-5xl brand-gold mb-2">500+</div>
-          <p class="text-gray-300 text-sm md:text-base">Students Taught</p>
-        </div>
-        <div>
-          <div class="font-heading text-4xl md:text-5xl brand-gold mb-2">10+</div>
-          <p class="text-gray-300 text-sm md:text-base">Years of Experience</p>
-        </div>
-        <div>
-          <div class="font-heading text-4xl md:text-5xl brand-gold mb-2">8</div>
-          <p class="text-gray-300 text-sm md:text-base">Max Class Size</p>
-        </div>
+  <section class="bg-brand-dark text-white py-20 px-6">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-4 gap-10 text-center">
+      <div>
+        <div class="text-5xl font-bold text-gold mb-2" style="font-family: 'Playfair Display', Georgia, serif;">500+</div>
+        <p class="text-brand-light text-sm">Students Taught</p>
+      </div>
+      <div>
+        <div class="text-5xl font-bold text-gold mb-2" style="font-family: 'Playfair Display', Georgia, serif;">90%</div>
+        <p class="text-brand-light text-sm">A/B Grade Rate</p>
+      </div>
+      <div>
+        <div class="text-5xl font-bold text-gold mb-2" style="font-family: 'Playfair Display', Georgia, serif;">8+</div>
+        <p class="text-brand-light text-sm">Years of Experience</p>
+      </div>
+      <div>
+        <div class="text-5xl font-bold text-gold mb-2" style="font-family: 'Playfair Display', Georgia, serif;">5</div>
+        <p class="text-brand-light text-sm">Dedicated Tutors</p>
       </div>
     </div>
   </section>
 
   <!-- Programmes Preview -->
-  <section class="bg-white py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="font-heading text-3xl md:text-4xl brand-navy text-center mb-6">Our Programmes</h2>
-      <p class="text-gray-600 text-center max-w-2xl mx-auto mb-14">Structured science programmes from Secondary to JC level, designed to build mastery through conceptual understanding.</p>
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl text-navy font-semibold text-center mb-4">Our Programmes</h2>
+      <p class="text-center mb-14 max-w-2xl mx-auto">Structured programmes designed to build strong economic foundations and exam technique from Secondary to JC level.</p>
       <div class="grid md:grid-cols-3 gap-8">
-        <a href="programmes.html" class="block bg-brand-light rounded-xl p-8 shadow-brand hover:shadow-brand-hover group" style="transition-property: box-shadow, transform; transition-duration: 200ms;">
-          <div class="w-12 h-12 bg-[#E8871E] rounded-lg flex items-center justify-center mb-5">
-            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+        <a href="programmes.html" class="card-hover block bg-white rounded-xl p-8" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-12 h-12 bg-brand-light rounded-lg flex items-center justify-center mb-5">
+            <span class="text-brand font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">S</span>
           </div>
-          <h3 class="font-heading text-xl brand-navy mb-3 group-hover:text-[#E8871E]" style="transition-property: color; transition-duration: 200ms;">Secondary Science</h3>
-          <p class="text-gray-600 leading-relaxed">Sec 1–4 Physics, Chemistry, and Biology programmes aligned with the MOE syllabus.</p>
+          <h3 class="text-xl text-navy font-semibold mb-3">Secondary Economics</h3>
+          <p class="text-sm leading-relaxed mb-4">Build a strong foundation in economic principles and essay-writing skills for Sec 1–4 students.</p>
+          <span class="text-brand font-medium text-sm">View programmes &rarr;</span>
         </a>
-        <a href="programmes.html" class="block bg-brand-light rounded-xl p-8 shadow-brand hover:shadow-brand-hover group" style="transition-property: box-shadow, transform; transition-duration: 200ms;">
-          <div class="w-12 h-12 bg-[#E8871E] rounded-lg flex items-center justify-center mb-5">
-            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+        <a href="programmes.html" class="card-hover block bg-white rounded-xl p-8" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-12 h-12 bg-gold-light rounded-lg flex items-center justify-center mb-5">
+            <span class="text-gold-dark font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">J</span>
           </div>
-          <h3 class="font-heading text-xl brand-navy mb-3 group-hover:text-[#E8871E]" style="transition-property: color; transition-duration: 200ms;">JC Science</h3>
-          <p class="text-gray-600 leading-relaxed">H2 Physics, Chemistry, and Biology for JC 1–2 with rigorous A-Level preparation.</p>
+          <h3 class="text-xl text-navy font-semibold mb-3">JC H2 Economics</h3>
+          <p class="text-sm leading-relaxed mb-4">Master case study analysis, essay structure, and economic reasoning for the A-Level H2 Economics exam.</p>
+          <span class="text-brand font-medium text-sm">View programmes &rarr;</span>
         </a>
-        <a href="programmes.html" class="block bg-brand-light rounded-xl p-8 shadow-brand hover:shadow-brand-hover group" style="transition-property: box-shadow, transform; transition-duration: 200ms;">
-          <div class="w-12 h-12 bg-[#E8871E] rounded-lg flex items-center justify-center mb-5">
-            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+        <a href="programmes.html" class="card-hover block bg-white rounded-xl p-8" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-12 h-12 bg-brand-light rounded-lg flex items-center justify-center mb-5">
+            <span class="text-brand font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">GP</span>
           </div>
-          <h3 class="font-heading text-xl brand-navy mb-3 group-hover:text-[#E8871E]" style="transition-property: color; transition-duration: 200ms;">Exam Prep</h3>
-          <p class="text-gray-600 leading-relaxed">Intensive revision workshops and mock exam practice for O-Level and A-Level sciences.</p>
+          <h3 class="text-xl text-navy font-semibold mb-3">General Paper</h3>
+          <p class="text-sm leading-relaxed mb-4">Strengthen critical thinking, comprehension, and argumentative writing skills for GP success.</p>
+          <span class="text-brand font-medium text-sm">View programmes &rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- Reviews / Testimonials -->
-  <section class="bg-brand-light py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="font-heading text-3xl md:text-4xl brand-navy text-center mb-14">What Our Students Say</h2>
-      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-        <div class="bg-white rounded-xl p-8 shadow-brand relative">
-          <div class="text-[#F0C020] text-6xl font-heading absolute top-4 left-6 leading-none">"</div>
-          <p class="text-gray-600 leading-relaxed mt-8 mb-6">Dr Ng's lessons completely changed how I see science. Instead of memorising, I actually understand the concepts now. My grades went from a C5 to an A2 in just two terms — I couldn't believe it.</p>
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-[#1B3A5C] flex items-center justify-center text-white font-semibold text-sm">WL</div>
-            <div>
-              <p class="font-semibold brand-navy">Wei Lin T.</p>
-              <p class="text-gray-500 text-sm">Sec 4, Crescent Girls' School</p>
-            </div>
+  <!-- Reviews -->
+  <section class="bg-white py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl text-navy font-semibold text-center mb-14">What Our Students Say</h2>
+      <div class="grid md:grid-cols-2 gap-10">
+        <div class="bg-cream rounded-xl p-8 relative" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="text-brand text-5xl absolute -top-3 left-6 opacity-20" style="font-family: 'Playfair Display', Georgia, serif;">&ldquo;</div>
+          <p class="leading-relaxed mb-6 relative z-10">"I went from a U grade to an A in just 8 months. Mr Toh's structured approach to essay writing and his ability to break down complex economic theories into simple, relatable examples completely changed how I approached the subject."</p>
+          <div>
+            <p class="font-semibold text-navy">Sarah Lim</p>
+            <p class="text-sm text-brand">Raffles Institution, A-Level Economics — A</p>
           </div>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-brand relative">
-          <div class="text-[#F0C020] text-6xl font-heading absolute top-4 left-6 leading-none">"</div>
-          <p class="text-gray-600 leading-relaxed mt-8 mb-6">The hands-on experiments make class so much more engaging. I used to dread chemistry but now it's my favourite subject. The small class size means I can ask questions without feeling shy.</p>
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-[#1B3A5C] flex items-center justify-center text-white font-semibold text-sm">RA</div>
-            <div>
-              <p class="font-semibold brand-navy">Ryan A.</p>
-              <p class="text-gray-500 text-sm">JC 1, Hwa Chong Institution</p>
-            </div>
+        <div class="bg-cream rounded-xl p-8 relative" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="text-brand text-5xl absolute -top-3 left-6 opacity-20" style="font-family: 'Playfair Display', Georgia, serif;">&ldquo;</div>
+          <p class="leading-relaxed mb-6 relative z-10">"The practice papers and model essays were incredibly helpful. The tutors here don't just teach you to memorise — they teach you how to think like an economist. I felt so well-prepared for my exams."</p>
+          <div>
+            <p class="font-semibold text-navy">Jonathan Ng</p>
+            <p class="text-sm text-brand">Hwa Chong Institution, A-Level Economics — A</p>
           </div>
         </div>
       </div>
@@ -194,32 +194,33 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-brand-navy py-14">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="grid md:grid-cols-3 gap-10">
-        <div>
-          <img src="brand_assets/logo.png" alt="Dr Ng's Science Studio" class="h-14 rounded-md mb-4">
-          <p class="text-gray-400 text-sm leading-relaxed">Making science enjoyable through interactive learning and personalised attention.</p>
-        </div>
-        <div>
-          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
-          <div class="flex flex-col gap-2">
-            <a href="index.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">Home</a>
-            <a href="about.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">About Us</a>
-            <a href="programmes.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">Programmes</a>
-            <a href="contact.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">Contact Us</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="text-white font-semibold mb-4">Contact</h4>
-          <p class="text-gray-400 text-sm mb-2">dnsciencestudio@gmail.com</p>
-          <p class="text-gray-400 text-sm mb-2">+65 9123 4567</p>
-          <p class="text-gray-400 text-sm">Mon – Fri: 2pm – 9pm<br>Sat – Sun: 9am – 6pm</p>
-        </div>
+  <footer class="bg-navy text-gray-300 py-14 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+      <div>
+        <h3 class="text-lg text-white font-semibold mb-4" style="font-family: 'Playfair Display', Georgia, serif;">Eugene Toh Academy</h3>
+        <p class="text-sm leading-relaxed">Singapore's trusted economics tuition centre, dedicated to helping students achieve academic excellence.</p>
       </div>
-      <div class="border-t border-gray-700 mt-10 pt-6 text-center">
-        <p class="text-gray-500 text-sm">&copy; 2025 Dr Ng's Science Studio. All rights reserved.</p>
+      <div>
+        <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-gold" style="transition: color 0.2s;">Home</a></li>
+          <li><a href="about.html" class="hover:text-gold" style="transition: color 0.2s;">About Us</a></li>
+          <li><a href="programmes.html" class="hover:text-gold" style="transition: color 0.2s;">Programmes</a></li>
+          <li><a href="contact.html" class="hover:text-gold" style="transition: color 0.2s;">Contact Us</a></li>
+        </ul>
       </div>
+      <div>
+        <h4 class="font-semibold text-white mb-4">Get In Touch</h4>
+        <ul class="space-y-2 text-sm">
+          <li>Email: <a href="mailto:eugene@tuitiongenius.com" class="hover:text-gold" style="transition: color 0.2s;">eugene@tuitiongenius.com</a></li>
+          <li>Phone: +65 9123 4567</li>
+          <li>Mon – Fri: 2pm – 9pm</li>
+          <li>Sat – Sun: 9am – 6pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto mt-10 pt-6 border-t border-gray-700 text-center text-xs text-gray-500">
+      &copy; 2025 Eugene Toh Academy. All rights reserved.
     </div>
   </footer>
 

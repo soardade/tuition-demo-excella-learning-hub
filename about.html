@@ -3,143 +3,143 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dr Ng's Science Studio — About Us</title>
+  <title>About Us — Eugene Toh Academy</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#1B6B7D', light: '#E8F4F6', dark: '#145662', darker: '#0E3D47' },
+            navy: { DEFAULT: '#1A2A3A', light: '#243B50' },
+            gold: { DEFAULT: '#D4953A', light: '#F5E6D0', dark: '#B87D2E' },
+            cream: '#F7F5F2',
+          },
+        },
+      },
+    };
+  </script>
   <style>
-    .font-heading { font-family: 'Playfair Display', Georgia, serif; }
-    .font-body { font-family: 'Inter', system-ui, sans-serif; }
-    .brand-navy { color: #1B3A5C; }
-    .bg-brand-navy { background-color: #1B3A5C; }
-    .brand-orange { color: #E8871E; }
-    .bg-brand-orange { background-color: #E8871E; }
-    .brand-gold { color: #F0C020; }
-    .bg-brand-gold { background-color: #F0C020; }
-    .bg-brand-light { background-color: #F0F4F8; }
-    .shadow-brand { box-shadow: 0 4px 20px rgba(27, 58, 92, 0.12); }
-    .shadow-brand-hover { box-shadow: 0 8px 30px rgba(27, 58, 92, 0.2); }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; color: #4A5568; }
+    h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; }
+    .card-hover { transition: transform 0.2s, opacity 0.2s; }
+    .card-hover:hover { transform: translateY(-4px); }
+    a:focus-visible { outline: 2px solid #1B6B7D; outline-offset: 2px; }
   </style>
 </head>
-<body class="font-body text-gray-800 bg-white">
+<body class="bg-cream">
 
-  <!-- Nav Bar -->
-  <nav class="bg-brand-navy sticky top-0 z-50">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+  <!-- Nav -->
+  <nav class="bg-navy sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Dr Ng's Science Studio" class="h-14 rounded-md">
-        <span class="text-white font-heading text-xl hidden sm:inline">Dr Ng's Science Studio</span>
+        <img src="brand_assets/logo.png" alt="Eugene Toh Academy" class="h-14 rounded-md">
+        <span class="text-white text-lg hidden sm:inline" style="font-family: 'Playfair Display', Georgia, serif;">Eugene Toh Academy</span>
       </a>
-      <div class="flex items-center gap-6">
-        <a href="index.html" class="text-gray-300 hover:text-[#F0C020] transition-colors duration-200">Home</a>
-        <a href="about.html" class="text-white font-medium hover:text-[#F0C020] transition-colors duration-200">About Us</a>
-        <a href="programmes.html" class="text-gray-300 hover:text-[#F0C020] transition-colors duration-200">Programmes</a>
-        <a href="contact.html" class="text-gray-300 hover:text-[#F0C020] transition-colors duration-200">Contact Us</a>
+      <div class="flex items-center gap-8 text-sm font-medium">
+        <a href="index.html" class="text-gray-300 hover:text-gold" style="transition: color 0.2s;">Home</a>
+        <a href="about.html" class="text-gold hover:opacity-80" style="transition: opacity 0.2s;">About Us</a>
+        <a href="programmes.html" class="text-gray-300 hover:text-gold" style="transition: color 0.2s;">Programmes</a>
+        <a href="contact.html" class="text-gray-300 hover:text-gold" style="transition: color 0.2s;">Contact Us</a>
       </div>
     </div>
   </nav>
 
   <!-- Hero Banner -->
-  <section class="bg-brand-navy py-20 relative overflow-hidden">
+  <section class="bg-gradient-to-br from-navy via-navy-light to-brand-dark text-white py-20 px-6 relative overflow-hidden">
     <div class="absolute inset-0 opacity-10">
-      <div class="absolute top-5 right-20 w-48 h-48 rounded-full bg-[#E8871E]"></div>
-      <div class="absolute bottom-5 left-10 w-36 h-36 rounded-full bg-[#F0C020]"></div>
+      <div class="absolute top-5 right-20 w-48 h-48 rounded-full bg-brand"></div>
+      <div class="absolute bottom-5 left-10 w-36 h-36 rounded-full bg-gold"></div>
     </div>
-    <div class="max-w-6xl mx-auto px-4 text-center relative z-10">
-      <h1 class="font-heading text-4xl md:text-5xl text-white mb-4">About Us</h1>
-      <p class="text-gray-300 text-lg max-w-xl mx-auto">Meet the team behind Dr Ng's Science Studio and discover our approach to science education.</p>
+    <div class="max-w-5xl mx-auto text-center relative z-10">
+      <h1 class="text-5xl font-bold mb-4">About Us</h1>
+      <p class="text-brand-light text-lg">The team behind your academic success</p>
     </div>
   </section>
 
   <!-- Founder's Message -->
-  <section class="bg-white py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-        <div>
-          <img src="https://placehold.co/500x600/1B3A5C/F0C020?text=Dr+Ng" alt="Dr Ng" class="rounded-xl shadow-brand w-full max-w-md mx-auto">
-        </div>
-        <div>
-          <h2 class="font-heading text-3xl md:text-4xl brand-navy mb-6">Founder's Message</h2>
-          <p class="text-gray-600 leading-relaxed mb-4">
-            "I founded Dr Ng's Science Studio with a simple belief: every student can fall in love with science when it's taught the right way. After years in academia and the classroom, I saw too many bright minds struggle — not because they lacked ability, but because they lacked the right environment."
-          </p>
-          <p class="text-gray-600 leading-relaxed mb-4">
-            "At our studio, we combine rigorous academic standards with genuine curiosity and exploration. Our small classes, hands-on experiments, and supportive atmosphere create the conditions for real learning — the kind that sticks with you long after exams are over."
-          </p>
-          <p class="text-gray-600 leading-relaxed mb-6">
-            "We don't just teach science. We help students think like scientists."
-          </p>
-          <p class="font-heading text-xl brand-navy">— Dr Ng</p>
-          <p class="text-gray-500 text-sm mt-1">Founder & Lead Educator</p>
-        </div>
+  <section class="py-20 px-6">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+      <div>
+        <img src="https://placehold.co/500x600/1A2A3A/F7F5F2?text=Eugene+Toh" alt="Eugene Toh, Founder" class="rounded-xl w-full" style="box-shadow: 0 8px 30px rgba(27,107,125,0.15);">
+      </div>
+      <div>
+        <h2 class="text-3xl text-navy font-semibold mb-6">Founder's Message</h2>
+        <p class="leading-relaxed mb-5">When I started Eugene Toh Academy, I had a simple belief: every student can excel at economics if given the right tools and guidance. Having seen too many students struggle not because of ability, but because of unclear teaching and rote memorisation, I set out to build something different.</p>
+        <p class="leading-relaxed mb-5">Our approach focuses on deep conceptual understanding, structured essay technique, and real-world application. We don't just prepare students for exams — we teach them to think critically about the economic forces shaping our world.</p>
+        <p class="leading-relaxed">Today, with a team of 5 dedicated tutors, we continue to uphold this vision, helping each student unlock their full potential in economics.</p>
+        <p class="mt-6 font-semibold text-navy">— Eugene Toh, Founder</p>
       </div>
     </div>
   </section>
 
   <!-- Our Methodology -->
-  <section class="bg-brand-light py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="font-heading text-3xl md:text-4xl brand-navy text-center mb-14">Our Methodology</h2>
+  <section class="bg-white py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl text-navy font-semibold text-center mb-14">Our Methodology</h2>
       <div class="grid md:grid-cols-4 gap-8">
-        <div class="bg-white rounded-xl p-8 shadow-brand text-center">
-          <div class="w-14 h-14 bg-[#1B3A5C] rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-[#F0C020] font-heading text-2xl font-bold">1</span>
+        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-12 h-12 mx-auto mb-5 bg-brand rounded-full flex items-center justify-center">
+            <span class="text-white font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">1</span>
           </div>
-          <h3 class="font-heading text-lg brand-navy mb-3">Diagnose</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">We assess each student's current understanding and identify specific knowledge gaps before creating a learning plan.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Diagnose</h3>
+          <p class="text-sm leading-relaxed">We assess each student's current understanding and identify specific gaps in their economic knowledge and exam technique.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-brand text-center">
-          <div class="w-14 h-14 bg-[#1B3A5C] rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-[#F0C020] font-heading text-2xl font-bold">2</span>
+        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-12 h-12 mx-auto mb-5 bg-brand rounded-full flex items-center justify-center">
+            <span class="text-white font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">2</span>
           </div>
-          <h3 class="font-heading text-lg brand-navy mb-3">Explain</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">Concepts are broken down using analogies, visual models, and real-world connections that make abstract ideas concrete.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Teach</h3>
+          <p class="text-sm leading-relaxed">Clear, structured lessons that break down complex economic theories into intuitive, relatable concepts with real-world examples.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-brand text-center">
-          <div class="w-14 h-14 bg-[#1B3A5C] rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-[#F0C020] font-heading text-2xl font-bold">3</span>
+        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-12 h-12 mx-auto mb-5 bg-brand rounded-full flex items-center justify-center">
+            <span class="text-white font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">3</span>
           </div>
-          <h3 class="font-heading text-lg brand-navy mb-3">Experiment</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">Hands-on activities and demonstrations reinforce understanding and develop scientific inquiry skills.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Practice</h3>
+          <p class="text-sm leading-relaxed">Rigorous practice with curated essay questions, case studies, and data response exercises with detailed feedback.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-brand text-center">
-          <div class="w-14 h-14 bg-[#1B3A5C] rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-[#F0C020] font-heading text-2xl font-bold">4</span>
+        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <div class="w-12 h-12 mx-auto mb-5 bg-brand rounded-full flex items-center justify-center">
+            <span class="text-white font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">4</span>
           </div>
-          <h3 class="font-heading text-lg brand-navy mb-3">Master</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">Targeted practice with exam-style questions and regular assessments ensure concepts are firmly consolidated.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Refine</h3>
+          <p class="text-sm leading-relaxed">Continuous refinement of exam technique, essay structure, and analytical skills through personalised coaching.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Teaching Team -->
-  <section class="bg-white py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="font-heading text-3xl md:text-4xl brand-navy text-center mb-14">Our Teaching Team</h2>
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl text-navy font-semibold text-center mb-14">Our Teaching Team</h2>
       <div class="grid md:grid-cols-3 gap-8">
-        <div class="bg-brand-light rounded-xl overflow-hidden shadow-brand">
-          <img src="https://placehold.co/400x300/2A4F7A/F0C020?text=Dr+Ng" alt="Dr Ng" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <img src="https://placehold.co/400x400/1B6B7D/FFFFFF?text=Eugene+Toh" alt="Eugene Toh" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="font-heading text-xl brand-navy mb-1">Dr Ng</h3>
-            <p class="brand-orange text-sm font-semibold mb-3">Physics & Chemistry</p>
-            <p class="text-gray-600 text-sm leading-relaxed">PhD in Applied Physics with over 15 years of teaching experience across Secondary and JC levels. Passionate about making complex science accessible.</p>
+            <h3 class="text-lg text-navy font-semibold mb-1">Eugene Toh</h3>
+            <p class="text-brand text-sm font-medium mb-3">Founder & Lead Economics Tutor</p>
+            <p class="text-sm leading-relaxed">NUS Economics graduate with 8+ years of teaching experience. Specialises in H2 Economics essay technique and case study analysis.</p>
           </div>
         </div>
-        <div class="bg-brand-light rounded-xl overflow-hidden shadow-brand">
-          <img src="https://placehold.co/400x300/2A4F7A/F0C020?text=Ms+Tan" alt="Ms Tan" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <img src="https://placehold.co/400x400/1B6B7D/FFFFFF?text=Rachel+Tan" alt="Rachel Tan" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="font-heading text-xl brand-navy mb-1">Ms Tan Mei Ling</h3>
-            <p class="brand-orange text-sm font-semibold mb-3">Biology & Chemistry</p>
-            <p class="text-gray-600 text-sm leading-relaxed">MSc in Biochemistry from NUS. Former MOE teacher with a knack for simplifying organic chemistry and cell biology for students.</p>
+            <h3 class="text-lg text-navy font-semibold mb-1">Rachel Tan</h3>
+            <p class="text-brand text-sm font-medium mb-3">Senior Economics Tutor</p>
+            <p class="text-sm leading-relaxed">Former MOE economics teacher with deep expertise in microeconomics and market failure topics. Known for her patient and clear teaching style.</p>
           </div>
         </div>
-        <div class="bg-brand-light rounded-xl overflow-hidden shadow-brand">
-          <img src="https://placehold.co/400x300/2A4F7A/F0C020?text=Mr+Lim" alt="Mr Lim" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+          <img src="https://placehold.co/400x400/1B6B7D/FFFFFF?text=Daniel+Koh" alt="Daniel Koh" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="font-heading text-xl brand-navy mb-1">Mr Lim Wei Jie</h3>
-            <p class="brand-orange text-sm font-semibold mb-3">Physics & Mathematics</p>
-            <p class="text-gray-600 text-sm leading-relaxed">BEng in Mechanical Engineering from NTU. Specialises in connecting physics concepts to real-world engineering applications.</p>
+            <h3 class="text-lg text-navy font-semibold mb-1">Daniel Koh</h3>
+            <p class="text-brand text-sm font-medium mb-3">Economics & GP Tutor</p>
+            <p class="text-sm leading-relaxed">SMU Economics honours graduate. Specialises in macroeconomics and General Paper, helping students connect economic concepts to current affairs.</p>
           </div>
         </div>
       </div>
@@ -147,32 +147,33 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-brand-navy py-14">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="grid md:grid-cols-3 gap-10">
-        <div>
-          <img src="brand_assets/logo.png" alt="Dr Ng's Science Studio" class="h-14 rounded-md mb-4">
-          <p class="text-gray-400 text-sm leading-relaxed">Making science enjoyable through interactive learning and personalised attention.</p>
-        </div>
-        <div>
-          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
-          <div class="flex flex-col gap-2">
-            <a href="index.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">Home</a>
-            <a href="about.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">About Us</a>
-            <a href="programmes.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">Programmes</a>
-            <a href="contact.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">Contact Us</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="text-white font-semibold mb-4">Contact</h4>
-          <p class="text-gray-400 text-sm mb-2">dnsciencestudio@gmail.com</p>
-          <p class="text-gray-400 text-sm mb-2">+65 9123 4567</p>
-          <p class="text-gray-400 text-sm">Mon – Fri: 2pm – 9pm<br>Sat – Sun: 9am – 6pm</p>
-        </div>
+  <footer class="bg-navy text-gray-300 py-14 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+      <div>
+        <h3 class="text-lg text-white font-semibold mb-4" style="font-family: 'Playfair Display', Georgia, serif;">Eugene Toh Academy</h3>
+        <p class="text-sm leading-relaxed">Singapore's trusted economics tuition centre, dedicated to helping students achieve academic excellence.</p>
       </div>
-      <div class="border-t border-gray-700 mt-10 pt-6 text-center">
-        <p class="text-gray-500 text-sm">&copy; 2025 Dr Ng's Science Studio. All rights reserved.</p>
+      <div>
+        <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-gold" style="transition: color 0.2s;">Home</a></li>
+          <li><a href="about.html" class="hover:text-gold" style="transition: color 0.2s;">About Us</a></li>
+          <li><a href="programmes.html" class="hover:text-gold" style="transition: color 0.2s;">Programmes</a></li>
+          <li><a href="contact.html" class="hover:text-gold" style="transition: color 0.2s;">Contact Us</a></li>
+        </ul>
       </div>
+      <div>
+        <h4 class="font-semibold text-white mb-4">Get In Touch</h4>
+        <ul class="space-y-2 text-sm">
+          <li>Email: <a href="mailto:eugene@tuitiongenius.com" class="hover:text-gold" style="transition: color 0.2s;">eugene@tuitiongenius.com</a></li>
+          <li>Phone: +65 9123 4567</li>
+          <li>Mon – Fri: 2pm – 9pm</li>
+          <li>Sat – Sun: 9am – 6pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto mt-10 pt-6 border-t border-gray-700 text-center text-xs text-gray-500">
+      &copy; 2025 Eugene Toh Academy. All rights reserved.
     </div>
   </footer>
 
