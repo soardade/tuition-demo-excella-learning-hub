@@ -3,155 +3,143 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us — Dowell Tuition Centre</title>
+  <title>Dr Ng's Science Studio — About Us</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              red: '#C41E2A',
-              'red-light': '#E8505A',
-              'red-dark': '#8B1520',
-              dark: '#1C1C2E',
-              'dark-light': '#2A2A42',
-              'dark-dark': '#121220',
-              cream: '#FEF2F2',
-              gold: '#D4942A',
-            }
-          },
-          fontFamily: {
-            heading: ['Georgia', 'serif'],
-            body: ['Roboto', 'system-ui', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: 'Roboto', system-ui, sans-serif; }
-    h1, h2, h3, h4, h5 { font-family: Georgia, serif; }
-    .card-hover { transition: transform 0.2s, opacity 0.2s; }
-    .card-hover:hover { transform: translateY(-4px); }
+    .font-heading { font-family: 'Playfair Display', Georgia, serif; }
+    .font-body { font-family: 'Inter', system-ui, sans-serif; }
+    .brand-navy { color: #1B3A5C; }
+    .bg-brand-navy { background-color: #1B3A5C; }
+    .brand-orange { color: #E8871E; }
+    .bg-brand-orange { background-color: #E8871E; }
+    .brand-gold { color: #F0C020; }
+    .bg-brand-gold { background-color: #F0C020; }
+    .bg-brand-light { background-color: #F0F4F8; }
+    .shadow-brand { box-shadow: 0 4px 20px rgba(27, 58, 92, 0.12); }
+    .shadow-brand-hover { box-shadow: 0 8px 30px rgba(27, 58, 92, 0.2); }
   </style>
 </head>
-<body class="bg-white text-gray-800 font-body">
+<body class="font-body text-gray-800 bg-white">
 
-  <!-- Nav -->
-  <nav class="bg-brand-dark sticky top-0 z-50 shadow-lg">
-    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+  <!-- Nav Bar -->
+  <nav class="bg-brand-navy sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-14 rounded-md bg-white p-1">
+        <img src="brand_assets/logo.png" alt="Dr Ng's Science Studio" class="h-14 rounded-md">
+        <span class="text-white font-heading text-xl hidden sm:inline">Dr Ng's Science Studio</span>
       </a>
-      <div class="hidden md:flex items-center gap-8">
-        <a href="index.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Home</a>
-        <a href="about.html" class="text-white font-medium hover:text-brand-red-light transition-opacity duration-200">About Us</a>
-        <a href="programmes.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Programmes</a>
-        <a href="contact.html" class="text-white/80 hover:text-brand-red-light transition-opacity duration-200">Contact Us</a>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="text-gray-300 hover:text-[#F0C020] transition-colors duration-200">Home</a>
+        <a href="about.html" class="text-white font-medium hover:text-[#F0C020] transition-colors duration-200">About Us</a>
+        <a href="programmes.html" class="text-gray-300 hover:text-[#F0C020] transition-colors duration-200">Programmes</a>
+        <a href="contact.html" class="text-gray-300 hover:text-[#F0C020] transition-colors duration-200">Contact Us</a>
       </div>
-      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-red" aria-label="Menu">&#9776;</button>
-    </div>
-    <div id="mobile-menu" class="hidden md:hidden bg-brand-dark-dark px-6 pb-4">
-      <a href="index.html" class="block py-2 text-white/80">Home</a>
-      <a href="about.html" class="block py-2 text-white font-medium">About Us</a>
-      <a href="programmes.html" class="block py-2 text-white/80">Programmes</a>
-      <a href="contact.html" class="block py-2 text-white/80">Contact Us</a>
     </div>
   </nav>
 
   <!-- Hero Banner -->
-  <section class="bg-gradient-to-br from-brand-dark via-brand-dark-dark to-brand-dark-light py-20">
-    <div class="max-w-7xl mx-auto px-6 text-center">
-      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">About Us</h1>
-      <p class="text-white/70 text-lg">Discover our story, our mission, and the people behind Dowell Tuition Centre.</p>
+  <section class="bg-brand-navy py-20 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-5 right-20 w-48 h-48 rounded-full bg-[#E8871E]"></div>
+      <div class="absolute bottom-5 left-10 w-36 h-36 rounded-full bg-[#F0C020]"></div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 text-center relative z-10">
+      <h1 class="font-heading text-4xl md:text-5xl text-white mb-4">About Us</h1>
+      <p class="text-gray-300 text-lg max-w-xl mx-auto">Meet the team behind Dr Ng's Science Studio and discover our approach to science education.</p>
     </div>
   </section>
 
   <!-- Founder's Message -->
-  <section class="py-20">
-    <div class="max-w-7xl mx-auto px-6">
+  <section class="bg-white py-20">
+    <div class="max-w-6xl mx-auto px-4">
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div>
-          <img src="https://placehold.co/500x600/1C1C2E/ffffff?text=Our+Founder" alt="Founder" class="rounded-xl shadow-lg shadow-brand-dark/10 w-full">
+          <img src="https://placehold.co/500x600/1B3A5C/F0C020?text=Dr+Ng" alt="Dr Ng" class="rounded-xl shadow-brand w-full max-w-md mx-auto">
         </div>
         <div>
-          <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-6">Founder's Message</h2>
-          <p class="text-gray-600 leading-relaxed mb-4">When I founded Dowell Tuition Centre, I had a clear mission: to provide quality education that truly makes a difference in every student's life. Our motto — Quality and Excellence — is not just a slogan; it is the standard we hold ourselves to every day.</p>
-          <p class="text-gray-600 leading-relaxed mb-4">Having spent years in education, I witnessed how the right guidance at the right time can transform a student's academic journey. Too many capable students were being left behind in overcrowded classrooms, and I was determined to change that.</p>
-          <p class="text-gray-600 leading-relaxed">Today, Dowell Tuition Centre stands as a place where dedicated educators and eager learners come together. We are committed to helping every student build confidence, master essential concepts, and achieve the results they deserve.</p>
+          <h2 class="font-heading text-3xl md:text-4xl brand-navy mb-6">Founder's Message</h2>
+          <p class="text-gray-600 leading-relaxed mb-4">
+            "I founded Dr Ng's Science Studio with a simple belief: every student can fall in love with science when it's taught the right way. After years in academia and the classroom, I saw too many bright minds struggle — not because they lacked ability, but because they lacked the right environment."
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-4">
+            "At our studio, we combine rigorous academic standards with genuine curiosity and exploration. Our small classes, hands-on experiments, and supportive atmosphere create the conditions for real learning — the kind that sticks with you long after exams are over."
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            "We don't just teach science. We help students think like scientists."
+          </p>
+          <p class="font-heading text-xl brand-navy">— Dr Ng</p>
+          <p class="text-gray-500 text-sm mt-1">Founder & Lead Educator</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Our Methodology -->
-  <section class="py-20 bg-gray-50">
-    <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl md:text-4xl font-bold text-brand-dark text-center mb-14">Our Methodology</h2>
+  <section class="bg-brand-light py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="font-heading text-3xl md:text-4xl brand-navy text-center mb-14">Our Methodology</h2>
       <div class="grid md:grid-cols-4 gap-8">
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
-          <div class="w-14 h-14 bg-brand-red rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-white font-bold text-xl">1</span>
+        <div class="bg-white rounded-xl p-8 shadow-brand text-center">
+          <div class="w-14 h-14 bg-[#1B3A5C] rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-[#F0C020] font-heading text-2xl font-bold">1</span>
           </div>
-          <h3 class="text-lg font-bold text-brand-dark mb-3">Assess</h3>
-          <p class="text-gray-600 text-sm">We begin by identifying each student's strengths, weaknesses, and learning style through diagnostic assessments.</p>
+          <h3 class="font-heading text-lg brand-navy mb-3">Diagnose</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">We assess each student's current understanding and identify specific knowledge gaps before creating a learning plan.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
-          <div class="w-14 h-14 bg-brand-red rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-white font-bold text-xl">2</span>
+        <div class="bg-white rounded-xl p-8 shadow-brand text-center">
+          <div class="w-14 h-14 bg-[#1B3A5C] rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-[#F0C020] font-heading text-2xl font-bold">2</span>
           </div>
-          <h3 class="text-lg font-bold text-brand-dark mb-3">Plan</h3>
-          <p class="text-gray-600 text-sm">A customised learning plan is developed, targeting specific areas for improvement aligned to the school syllabus.</p>
+          <h3 class="font-heading text-lg brand-navy mb-3">Explain</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Concepts are broken down using analogies, visual models, and real-world connections that make abstract ideas concrete.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
-          <div class="w-14 h-14 bg-brand-red rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-white font-bold text-xl">3</span>
+        <div class="bg-white rounded-xl p-8 shadow-brand text-center">
+          <div class="w-14 h-14 bg-[#1B3A5C] rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-[#F0C020] font-heading text-2xl font-bold">3</span>
           </div>
-          <h3 class="text-lg font-bold text-brand-dark mb-3">Teach</h3>
-          <p class="text-gray-600 text-sm">Our tutors deliver engaging lessons in small groups, using proven teaching techniques and real exam questions.</p>
+          <h3 class="font-heading text-lg brand-navy mb-3">Experiment</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Hands-on activities and demonstrations reinforce understanding and develop scientific inquiry skills.</p>
         </div>
-        <div class="bg-white rounded-xl p-8 shadow-lg shadow-brand-dark/8 border border-gray-100 text-center">
-          <div class="w-14 h-14 bg-brand-red rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-white font-bold text-xl">4</span>
+        <div class="bg-white rounded-xl p-8 shadow-brand text-center">
+          <div class="w-14 h-14 bg-[#1B3A5C] rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-[#F0C020] font-heading text-2xl font-bold">4</span>
           </div>
-          <h3 class="text-lg font-bold text-brand-dark mb-3">Review</h3>
-          <p class="text-gray-600 text-sm">Regular progress reviews and parent updates ensure students stay on track and continuously improve.</p>
+          <h3 class="font-heading text-lg brand-navy mb-3">Master</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Targeted practice with exam-style questions and regular assessments ensure concepts are firmly consolidated.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Teaching Team -->
-  <section class="py-20">
-    <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl md:text-4xl font-bold text-brand-dark text-center mb-14">Our Teaching Team</h2>
+  <section class="bg-white py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="font-heading text-3xl md:text-4xl brand-navy text-center mb-14">Our Teaching Team</h2>
       <div class="grid md:grid-cols-3 gap-8">
-        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-dark/8 border border-gray-100">
-          <img src="https://placehold.co/400x350/C41E2A/ffffff?text=Mr+Tan" alt="Mr Tan" class="w-full h-56 object-cover">
+        <div class="bg-brand-light rounded-xl overflow-hidden shadow-brand">
+          <img src="https://placehold.co/400x300/2A4F7A/F0C020?text=Dr+Ng" alt="Dr Ng" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-xl font-bold text-brand-dark mb-1">Mr Kevin Tan</h3>
-            <p class="text-brand-red font-medium text-sm mb-3">Mathematics</p>
-            <p class="text-gray-600 text-sm">NIE-trained educator with over 12 years of experience teaching O-Level and A-Level Mathematics. Passionate about making complex concepts accessible.</p>
+            <h3 class="font-heading text-xl brand-navy mb-1">Dr Ng</h3>
+            <p class="brand-orange text-sm font-semibold mb-3">Physics & Chemistry</p>
+            <p class="text-gray-600 text-sm leading-relaxed">PhD in Applied Physics with over 15 years of teaching experience across Secondary and JC levels. Passionate about making complex science accessible.</p>
           </div>
         </div>
-        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-dark/8 border border-gray-100">
-          <img src="https://placehold.co/400x350/8B1520/ffffff?text=Ms+Ng" alt="Ms Ng" class="w-full h-56 object-cover">
+        <div class="bg-brand-light rounded-xl overflow-hidden shadow-brand">
+          <img src="https://placehold.co/400x300/2A4F7A/F0C020?text=Ms+Tan" alt="Ms Tan" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-xl font-bold text-brand-dark mb-1">Ms Jessica Ng</h3>
-            <p class="text-brand-red font-medium text-sm mb-3">Science</p>
-            <p class="text-gray-600 text-sm">NUS Science graduate with 8 years of tutoring experience. Specialises in Physics and Chemistry with a hands-on experimental approach.</p>
+            <h3 class="font-heading text-xl brand-navy mb-1">Ms Tan Mei Ling</h3>
+            <p class="brand-orange text-sm font-semibold mb-3">Biology & Chemistry</p>
+            <p class="text-gray-600 text-sm leading-relaxed">MSc in Biochemistry from NUS. Former MOE teacher with a knack for simplifying organic chemistry and cell biology for students.</p>
           </div>
         </div>
-        <div class="card-hover bg-white rounded-xl overflow-hidden shadow-lg shadow-brand-dark/8 border border-gray-100">
-          <img src="https://placehold.co/400x350/1C1C2E/ffffff?text=Mr+Lee" alt="Mr Lee" class="w-full h-56 object-cover">
+        <div class="bg-brand-light rounded-xl overflow-hidden shadow-brand">
+          <img src="https://placehold.co/400x300/2A4F7A/F0C020?text=Mr+Lim" alt="Mr Lim" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-xl font-bold text-brand-dark mb-1">Mr David Lee</h3>
-            <p class="text-brand-red font-medium text-sm mb-3">English &amp; GP</p>
-            <p class="text-gray-600 text-sm">Former MOE English teacher with a Master's in Education. Expert in essay writing, comprehension strategies, and General Paper preparation.</p>
+            <h3 class="font-heading text-xl brand-navy mb-1">Mr Lim Wei Jie</h3>
+            <p class="brand-orange text-sm font-semibold mb-3">Physics & Mathematics</p>
+            <p class="text-gray-600 text-sm leading-relaxed">BEng in Mechanical Engineering from NTU. Specialises in connecting physics concepts to real-world engineering applications.</p>
           </div>
         </div>
       </div>
@@ -159,42 +147,34 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-brand-dark-dark text-white">
-    <div class="max-w-7xl mx-auto px-6 py-14">
+  <footer class="bg-brand-navy py-14">
+    <div class="max-w-6xl mx-auto px-4">
       <div class="grid md:grid-cols-3 gap-10">
         <div>
-          <img src="brand_assets/logo.png" alt="Dowell Tuition Centre" class="h-16 rounded-md bg-white p-1 mb-4">
-          <p class="text-white/60 text-sm leading-relaxed">Quality and excellence in education — empowering students to reach their highest potential.</p>
+          <img src="brand_assets/logo.png" alt="Dr Ng's Science Studio" class="h-14 rounded-md mb-4">
+          <p class="text-gray-400 text-sm leading-relaxed">Making science enjoyable through interactive learning and personalised attention.</p>
         </div>
         <div>
-          <h4 class="font-bold text-lg mb-4">Quick Links</h4>
-          <ul class="space-y-2">
-            <li><a href="index.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Home</a></li>
-            <li><a href="about.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">About Us</a></li>
-            <li><a href="programmes.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Programmes</a></li>
-            <li><a href="contact.html" class="text-white/70 hover:text-brand-red-light transition-opacity duration-200">Contact Us</a></li>
-          </ul>
+          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+          <div class="flex flex-col gap-2">
+            <a href="index.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">Home</a>
+            <a href="about.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">About Us</a>
+            <a href="programmes.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">Programmes</a>
+            <a href="contact.html" class="text-gray-400 hover:text-[#F0C020] transition-colors duration-200 text-sm">Contact Us</a>
+          </div>
         </div>
         <div>
-          <h4 class="font-bold text-lg mb-4">Contact</h4>
-          <ul class="space-y-2 text-white/70 text-sm">
-            <li>Email: ask.dowell@gmail.com</li>
-            <li>Phone: +65 9123 4567</li>
-            <li>Mon – Fri: 2:00 PM – 9:30 PM</li>
-            <li>Sat – Sun: 9:00 AM – 6:00 PM</li>
-          </ul>
+          <h4 class="text-white font-semibold mb-4">Contact</h4>
+          <p class="text-gray-400 text-sm mb-2">dnsciencestudio@gmail.com</p>
+          <p class="text-gray-400 text-sm mb-2">+65 9123 4567</p>
+          <p class="text-gray-400 text-sm">Mon – Fri: 2pm – 9pm<br>Sat – Sun: 9am – 6pm</p>
         </div>
       </div>
-      <div class="border-t border-white/10 mt-10 pt-8 text-center text-white/40 text-sm">
-        &copy; 2025 Dowell Tuition Centre. All rights reserved.
+      <div class="border-t border-gray-700 mt-10 pt-6 text-center">
+        <p class="text-gray-500 text-sm">&copy; 2025 Dr Ng's Science Studio. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
-  <script>
-    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-      document.getElementById('mobile-menu').classList.toggle('hidden');
-    });
-  </script>
 </body>
 </html>
