@@ -1,227 +1,283 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Evo Learning Hub — Inspiring Growth, Achieving Excellence</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Excella Learning Hub</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            brand: { DEFAULT: '#0099FF', light: '#E6F4FF', dark: '#0077CC', darker: '#005599' },
-            navy: { DEFAULT: '#1A2332', light: '#243344' },
-            pink: { DEFAULT: '#FF3399', light: '#FFE6F2', dark: '#CC2277' },
-            green: { DEFAULT: '#00CC44', light: '#E6FFEE', dark: '#009933' },
-            cream: '#F8FAFB',
+            brand: {
+              50: '#F1F8E9',
+              100: '#DCEDC8',
+              200: '#C5E1A5',
+              300: '#9CCC65',
+              400: '#7CB342',
+              500: '#689F38',
+              600: '#558B2F',
+              700: '#33691E',
+              dark: '#1A1A1A',
+            }
           },
-        },
-      },
-    };
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            body: ['"Inter"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
   </script>
   <style>
     html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', system-ui, sans-serif; color: #4A5568; }
-    h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; }
-    .btn-primary { transition: transform 0.2s, opacity 0.2s; }
-    .btn-primary:hover { transform: translateY(-1px); opacity: 0.92; }
-    .btn-primary:active { transform: translateY(0); }
-    .btn-primary:focus-visible { outline: 2px solid #FF3399; outline-offset: 2px; }
-    .card-hover { transition: transform 0.2s, opacity 0.2s; }
-    .card-hover:hover { transform: translateY(-4px); }
-    a:focus-visible { outline: 2px solid #0099FF; outline-offset: 2px; }
+    .hero-gradient {
+      background: linear-gradient(135deg, #1A1A1A 0%, #33691E 50%, #558B2F 100%);
+    }
+    .card-shadow {
+      box-shadow: 0 4px 20px rgba(124, 179, 66, 0.12), 0 1px 4px rgba(0,0,0,0.06);
+    }
+    .card-shadow-hover {
+      box-shadow: 0 8px 32px rgba(124, 179, 66, 0.2), 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .stat-shadow {
+      box-shadow: 0 4px 24px rgba(85, 139, 47, 0.15);
+    }
   </style>
 </head>
-<body class="bg-cream">
+<body class="font-body text-brand-dark bg-white">
 
-  <!-- Nav -->
-  <nav class="bg-navy sticky top-0 z-50">
-    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Evo Learning Hub" class="h-14 rounded-md">
-        <span class="text-white text-lg hidden sm:inline" style="font-family: 'Playfair Display', Georgia, serif;">Evo Learning Hub</span>
-      </a>
-      <div class="flex items-center gap-8 text-sm font-medium">
-        <a href="index.html" class="text-pink hover:opacity-80" style="transition: opacity 0.2s;">Home</a>
-        <a href="about.html" class="text-gray-300 hover:text-pink" style="transition: color 0.2s;">About Us</a>
-        <a href="programmes.html" class="text-gray-300 hover:text-pink" style="transition: color 0.2s;">Programmes</a>
-        <a href="contact.html" class="text-gray-300 hover:text-pink" style="transition: color 0.2s;">Contact Us</a>
+  <!-- Nav Bar -->
+  <nav class="bg-brand-dark sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="brand_assets/logo.png" alt="Excella Learning Hub" class="h-14 rounded-md" />
+        </a>
+        <!-- Mobile menu button -->
+        <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="sm:hidden text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 rounded p-1 hover:bg-white/10 active:bg-white/20 transition-colors duration-200">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="hidden sm:flex items-center gap-8">
+          <a href="index.html" class="text-brand-300 font-semibold text-sm tracking-wide hover:text-white focus-visible:ring-2 focus-visible:ring-brand-400 rounded px-2 py-1 active:text-brand-200 transition-colors duration-200">Home</a>
+          <a href="about.html" class="text-gray-300 font-medium text-sm tracking-wide hover:text-white focus-visible:ring-2 focus-visible:ring-brand-400 rounded px-2 py-1 active:text-brand-200 transition-colors duration-200">About Us</a>
+          <a href="programmes.html" class="text-gray-300 font-medium text-sm tracking-wide hover:text-white focus-visible:ring-2 focus-visible:ring-brand-400 rounded px-2 py-1 active:text-brand-200 transition-colors duration-200">Programmes</a>
+          <a href="contact.html" class="text-gray-300 font-medium text-sm tracking-wide hover:text-white focus-visible:ring-2 focus-visible:ring-brand-400 rounded px-2 py-1 active:text-brand-200 transition-colors duration-200">Contact Us</a>
+        </div>
+      </div>
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="hidden sm:hidden pb-4 space-y-2">
+        <a href="index.html" class="block text-brand-300 font-semibold text-sm px-2 py-2 rounded hover:bg-white/10 transition-colors duration-200">Home</a>
+        <a href="about.html" class="block text-gray-300 text-sm px-2 py-2 rounded hover:bg-white/10 transition-colors duration-200">About Us</a>
+        <a href="programmes.html" class="block text-gray-300 text-sm px-2 py-2 rounded hover:bg-white/10 transition-colors duration-200">Programmes</a>
+        <a href="contact.html" class="block text-gray-300 text-sm px-2 py-2 rounded hover:bg-white/10 transition-colors duration-200">Contact Us</a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero -->
-  <section class="bg-gradient-to-br from-navy via-navy-light to-brand-darker text-white py-28 px-6 relative overflow-hidden">
+  <!-- Hero Section -->
+  <section class="hero-gradient relative overflow-hidden">
     <div class="absolute inset-0 opacity-10">
-      <div class="absolute top-10 left-10 w-40 h-40 rounded-full bg-brand"></div>
-      <div class="absolute bottom-10 right-20 w-60 h-60 rounded-full bg-pink"></div>
-      <div class="absolute top-1/2 left-2/3 w-32 h-32 rounded-full bg-green"></div>
+      <div class="absolute top-10 right-10 w-64 h-64 bg-brand-300 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-10 left-10 w-48 h-48 bg-brand-400 rounded-full blur-3xl"></div>
     </div>
-    <div class="max-w-5xl mx-auto text-center relative z-10">
-      <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">Evo Learning Hub</h1>
-      <p class="text-xl md:text-2xl font-light mb-4" style="color: #66CCFF;">Inspiring Growth, Achieving Excellence</p>
-      <p class="text-lg max-w-2xl mx-auto mb-10 text-gray-300">A dedicated learning centre empowering students with the knowledge, confidence, and skills to excel in their academic journey.</p>
-      <a href="contact.html" class="btn-primary inline-block bg-pink text-white font-semibold px-8 py-4 rounded-lg text-lg" style="box-shadow: 0 4px 20px rgba(255,51,153,0.3);">Enrol Today</a>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 text-center">
+      <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+        Nurturing Academic<br />
+        <span class="text-brand-300">Excellence</span>, One Student at a Time
+      </h1>
+      <p class="text-gray-300 text-lg sm:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+        Empowering students with the knowledge, confidence, and skills to excel in their studies and beyond.
+      </p>
+      <a href="contact.html" class="inline-block bg-brand-400 text-white font-semibold px-8 py-4 rounded-lg text-lg hover:bg-brand-500 focus-visible:ring-2 focus-visible:ring-brand-300 focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark active:bg-brand-600 transform hover:scale-105 active:scale-95 transition-transform duration-200">
+        Enquire Now
+      </a>
     </div>
   </section>
 
   <!-- Introduction -->
-  <section class="py-20 px-6">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-3xl text-navy font-semibold mb-6">Where Every Student Evolves</h2>
-      <p class="text-lg leading-relaxed">At Evo Learning Hub, we believe every student has the potential to thrive. Our experienced educators combine proven teaching methodologies with personalised attention to help students build strong foundations, develop critical thinking skills, and achieve outstanding results. From Secondary to JC level, we nurture academic growth in a supportive and engaging environment.</p>
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark mb-6">Welcome to Excella Learning Hub</h2>
+      <p class="text-gray-600 text-lg leading-relaxed">
+        At Excella Learning Hub, we believe every student has the potential to achieve greatness. Our dedicated team of experienced tutors provides personalised guidance and structured learning programmes that build strong academic foundations. From secondary school to JC, we help students gain clarity, confidence, and consistently stronger results.
+      </p>
     </div>
   </section>
 
   <!-- Why Choose Us -->
-  <section class="bg-white py-20 px-6">
-    <div class="max-w-6xl mx-auto">
-      <h2 class="text-3xl text-navy font-semibold text-center mb-14">Why Choose Us</h2>
-      <div class="grid md:grid-cols-4 gap-8">
-        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
-          <div class="w-14 h-14 mx-auto mb-5 bg-brand-light rounded-full flex items-center justify-center">
-            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+  <section class="py-20 bg-brand-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-14">Why Choose Us</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="bg-white rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
+          <div class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
           </div>
-          <h3 class="text-lg text-navy font-semibold mb-3">Small Class Sizes</h3>
-          <p class="text-sm leading-relaxed">Maximum 8 students per class for personalised attention and active participation in every lesson.</p>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-3">Small Class Sizes</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Intimate learning groups ensure every student receives the individual attention they need to thrive.</p>
         </div>
-        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
-          <div class="w-14 h-14 mx-auto mb-5 bg-brand-light rounded-full flex items-center justify-center">
-            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+
+        <div class="bg-white rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
+          <div class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
           </div>
-          <h3 class="text-lg text-navy font-semibold mb-3">Experienced Tutors</h3>
-          <p class="text-sm leading-relaxed">Our team of dedicated educators brings years of teaching experience and deep subject-matter expertise.</p>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-3">Experienced Tutors</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Our tutors bring years of teaching expertise and deep subject knowledge to every lesson.</p>
         </div>
-        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
-          <div class="w-14 h-14 mx-auto mb-5 bg-brand-light rounded-full flex items-center justify-center">
-            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+
+        <div class="bg-white rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
+          <div class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
           </div>
-          <h3 class="text-lg text-navy font-semibold mb-3">Proven Results</h3>
-          <p class="text-sm leading-relaxed">Over 95% of our students show significant grade improvement within their first two terms with us.</p>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-3">Proven Results</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">A track record of helping students achieve significant grade improvements across all subjects.</p>
         </div>
-        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
-          <div class="w-14 h-14 mx-auto mb-5 bg-brand-light rounded-full flex items-center justify-center">
-            <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+
+        <div class="bg-white rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
+          <div class="w-14 h-14 bg-brand-100 rounded-lg flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
           </div>
-          <h3 class="text-lg text-navy font-semibold mb-3">Personalised Attention</h3>
-          <p class="text-sm leading-relaxed">Tailored learning plans and regular progress tracking to ensure every student reaches their full potential.</p>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-3">Personalised Attention</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Tailored learning plans that address each student's unique strengths, gaps, and goals.</p>
         </div>
+
       </div>
     </div>
   </section>
 
-  <!-- Statistics -->
-  <section class="bg-gradient-to-r from-brand-dark to-brand-darker text-white py-20 px-6">
-    <div class="max-w-5xl mx-auto grid md:grid-cols-4 gap-10 text-center">
-      <div>
-        <div class="text-5xl font-bold text-pink mb-2" style="font-family: 'Playfair Display', Georgia, serif;">500+</div>
-        <p class="text-brand-light text-sm">Students Taught</p>
-      </div>
-      <div>
-        <div class="text-5xl font-bold text-pink mb-2" style="font-family: 'Playfair Display', Georgia, serif;">95%</div>
-        <p class="text-brand-light text-sm">Pass Rate</p>
-      </div>
-      <div>
-        <div class="text-5xl font-bold text-pink mb-2" style="font-family: 'Playfair Display', Georgia, serif;">10+</div>
-        <p class="text-brand-light text-sm">Years of Experience</p>
-      </div>
-      <div>
-        <div class="text-5xl font-bold text-pink mb-2" style="font-family: 'Playfair Display', Georgia, serif;">6</div>
-        <p class="text-brand-light text-sm">Dedicated Tutors</p>
+  <!-- Statistics Section -->
+  <section class="py-20 bg-brand-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+        <div class="bg-brand-700/50 rounded-xl p-10 stat-shadow">
+          <p class="font-display text-5xl font-bold text-brand-300 mb-2">95%</p>
+          <p class="text-gray-300 text-sm font-medium tracking-wide uppercase">Pass Rate</p>
+        </div>
+        <div class="bg-brand-700/50 rounded-xl p-10 stat-shadow">
+          <p class="font-display text-5xl font-bold text-brand-300 mb-2">500+</p>
+          <p class="text-gray-300 text-sm font-medium tracking-wide uppercase">Students Taught</p>
+        </div>
+        <div class="bg-brand-700/50 rounded-xl p-10 stat-shadow">
+          <p class="font-display text-5xl font-bold text-brand-300 mb-2">10+</p>
+          <p class="text-gray-300 text-sm font-medium tracking-wide uppercase">Years of Experience</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Programmes Preview -->
-  <section class="py-20 px-6">
-    <div class="max-w-6xl mx-auto">
-      <h2 class="text-3xl text-navy font-semibold text-center mb-4">Our Programmes</h2>
-      <p class="text-center mb-14 max-w-2xl mx-auto">Comprehensive programmes from Secondary to JC level, designed to build strong foundations and exam confidence.</p>
-      <div class="grid md:grid-cols-3 gap-8">
-        <a href="programmes.html" class="card-hover block bg-white rounded-xl p-8" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
-          <div class="w-12 h-12 bg-brand-light rounded-lg flex items-center justify-center mb-5">
-            <span class="text-brand font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">S</span>
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-6">Our Programmes</h2>
+      <p class="text-gray-600 text-center max-w-2xl mx-auto mb-14">Comprehensive tuition programmes for Secondary and JC students, designed to build mastery and exam confidence.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <a href="programmes.html" class="group bg-brand-50 rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
+          <div class="w-12 h-12 bg-brand-400 rounded-lg flex items-center justify-center mb-5">
+            <span class="text-white font-bold text-lg">M</span>
           </div>
-          <h3 class="text-xl text-navy font-semibold mb-3">Secondary Level</h3>
-          <p class="text-sm leading-relaxed mb-4">Math, Science, and English programmes for Sec 1–4 students, focused on building strong fundamentals and exam readiness.</p>
-          <span class="text-brand font-medium text-sm">View programmes &rarr;</span>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-2 group-hover:text-brand-600 transition-colors duration-200">Mathematics</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">From E-Math to H2 Math — structured problem-solving and exam techniques.</p>
         </a>
-        <a href="programmes.html" class="card-hover block bg-white rounded-xl p-8" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
-          <div class="w-12 h-12 bg-pink-light rounded-lg flex items-center justify-center mb-5">
-            <span class="text-pink-dark font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">JC</span>
+
+        <a href="programmes.html" class="group bg-brand-50 rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
+          <div class="w-12 h-12 bg-brand-400 rounded-lg flex items-center justify-center mb-5">
+            <span class="text-white font-bold text-lg">S</span>
           </div>
-          <h3 class="text-xl text-navy font-semibold mb-3">JC Level</h3>
-          <p class="text-sm leading-relaxed mb-4">H2 Math, H2 Physics, H2 Chemistry, and GP — rigorous preparation for the A-Level examinations.</p>
-          <span class="text-brand font-medium text-sm">View programmes &rarr;</span>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-2 group-hover:text-brand-600 transition-colors duration-200">Science</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Physics, Chemistry, and Biology — concept mastery with practical application.</p>
         </a>
-        <a href="programmes.html" class="card-hover block bg-white rounded-xl p-8" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
-          <div class="w-12 h-12 bg-green-light rounded-lg flex items-center justify-center mb-5">
-            <span class="text-green-dark font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">+</span>
+
+        <a href="programmes.html" class="group bg-brand-50 rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
+          <div class="w-12 h-12 bg-brand-400 rounded-lg flex items-center justify-center mb-5">
+            <span class="text-white font-bold text-lg">E</span>
           </div>
-          <h3 class="text-xl text-navy font-semibold mb-3">Enrichment</h3>
-          <p class="text-sm leading-relaxed mb-4">Supplementary workshops and holiday intensives to boost understanding and close knowledge gaps effectively.</p>
-          <span class="text-brand font-medium text-sm">View programmes &rarr;</span>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-2 group-hover:text-brand-600 transition-colors duration-200">English</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">Comprehensive language skills — comprehension, composition, and oral communication.</p>
+        </a>
+
+      </div>
+      <div class="text-center mt-12">
+        <a href="programmes.html" class="inline-block border-2 border-brand-400 text-brand-600 font-semibold px-8 py-3 rounded-lg hover:bg-brand-400 hover:text-white focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2 active:bg-brand-600 transform hover:scale-105 active:scale-95 transition-transform duration-200">
+          View All Programmes
         </a>
       </div>
     </div>
   </section>
 
-  <!-- Reviews -->
-  <section class="bg-white py-20 px-6">
-    <div class="max-w-5xl mx-auto">
-      <h2 class="text-3xl text-navy font-semibold text-center mb-14">What Our Students Say</h2>
-      <div class="grid md:grid-cols-2 gap-10">
-        <div class="bg-cream rounded-xl p-8 relative" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
-          <div class="text-brand text-5xl absolute -top-3 left-6 opacity-20" style="font-family: 'Playfair Display', Georgia, serif;">&ldquo;</div>
-          <p class="leading-relaxed mb-6 relative z-10">"Evo Learning Hub completely transformed my approach to studying. The tutors are incredibly patient and know exactly how to explain difficult concepts. My grades improved from a C5 to an A2 in just two terms!"</p>
-          <div>
-            <p class="font-semibold text-navy">Rachel Tan</p>
-            <p class="text-sm text-brand">CHIJ St. Nicholas Girls' School — O-Level Math, A2</p>
+  <!-- Reviews / Testimonials -->
+  <section class="py-20 bg-brand-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-14">What Our Students Say</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <div class="bg-white rounded-xl p-8 card-shadow relative">
+          <div class="absolute -top-3 left-8 text-brand-300 text-6xl font-display leading-none">&ldquo;</div>
+          <p class="text-gray-600 leading-relaxed mt-4 mb-6">The tutors at Excella really took the time to understand my weaknesses. My Math grades jumped from a C5 to an A2 in just two terms. I finally feel confident going into exams.</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-brand-200 rounded-full flex items-center justify-center">
+              <span class="text-brand-700 font-bold text-sm">JT</span>
+            </div>
+            <div>
+              <p class="font-semibold text-brand-dark text-sm">Jonathan Tan</p>
+              <p class="text-gray-500 text-xs">Sec 4, Dunman Secondary School</p>
+            </div>
           </div>
         </div>
-        <div class="bg-cream rounded-xl p-8 relative" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
-          <div class="text-brand text-5xl absolute -top-3 left-6 opacity-20" style="font-family: 'Playfair Display', Georgia, serif;">&ldquo;</div>
-          <p class="leading-relaxed mb-6 relative z-10">"The small class sizes made a huge difference. I could ask questions without feeling shy, and the teachers always made sure I understood before moving on. I finally enjoy science class!"</p>
-          <div>
-            <p class="font-semibold text-navy">Marcus Lee</p>
-            <p class="text-sm text-brand">Anglo-Chinese School — O-Level Science, A1</p>
+
+        <div class="bg-white rounded-xl p-8 card-shadow relative">
+          <div class="absolute -top-3 left-8 text-brand-300 text-6xl font-display leading-none">&ldquo;</div>
+          <p class="text-gray-600 leading-relaxed mt-4 mb-6">I was struggling with H2 Chemistry, but the structured approach here made everything click. The small class size meant I could always ask questions without feeling lost.</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-brand-200 rounded-full flex items-center justify-center">
+              <span class="text-brand-700 font-bold text-sm">SL</span>
+            </div>
+            <div>
+              <p class="font-semibold text-brand-dark text-sm">Sarah Lim</p>
+              <p class="text-gray-500 text-xs">JC 2, Temasek Junior College</p>
+            </div>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="bg-navy text-gray-300 py-14 px-6">
-    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
-      <div>
-        <h3 class="text-lg text-white font-semibold mb-4" style="font-family: 'Playfair Display', Georgia, serif;">Evo Learning Hub</h3>
-        <p class="text-sm leading-relaxed">Empowering students to evolve, grow, and achieve academic excellence through personalised learning and dedicated mentorship.</p>
+  <footer class="bg-brand-dark py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div>
+          <img src="brand_assets/logo.png" alt="Excella Learning Hub" class="h-14 rounded-md mb-4" />
+          <p class="text-gray-400 text-sm leading-relaxed">Empowering students with the knowledge, confidence, and skills to excel in their studies and beyond.</p>
+        </div>
+        <div>
+          <h3 class="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-gray-400 text-sm hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400 rounded transition-colors duration-200">Home</a></li>
+            <li><a href="about.html" class="text-gray-400 text-sm hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400 rounded transition-colors duration-200">About Us</a></li>
+            <li><a href="programmes.html" class="text-gray-400 text-sm hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400 rounded transition-colors duration-200">Programmes</a></li>
+            <li><a href="contact.html" class="text-gray-400 text-sm hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400 rounded transition-colors duration-200">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Contact</h3>
+          <ul class="space-y-2">
+            <li class="text-gray-400 text-sm">excellahub@gmail.com</li>
+            <li class="text-gray-400 text-sm">liyunxiu@gmail.com</li>
+            <li><a href="https://www.facebook.com/excellalearning/" class="text-gray-400 text-sm hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400 rounded transition-colors duration-200">Facebook</a></li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4 class="font-semibold text-white mb-4">Quick Links</h4>
-        <ul class="space-y-2 text-sm">
-          <li><a href="index.html" class="hover:text-pink" style="transition: color 0.2s;">Home</a></li>
-          <li><a href="about.html" class="hover:text-pink" style="transition: color 0.2s;">About Us</a></li>
-          <li><a href="programmes.html" class="hover:text-pink" style="transition: color 0.2s;">Programmes</a></li>
-          <li><a href="contact.html" class="hover:text-pink" style="transition: color 0.2s;">Contact Us</a></li>
-        </ul>
+      <div class="border-t border-gray-700 mt-10 pt-8 text-center">
+        <p class="text-gray-500 text-sm">&copy; 2025 Excella Learning Hub. All rights reserved.</p>
       </div>
-      <div>
-        <h4 class="font-semibold text-white mb-4">Get In Touch</h4>
-        <ul class="space-y-2 text-sm">
-          <li>Email: <a href="mailto:rosrosrosalind@yahoo.com.sg" class="hover:text-pink" style="transition: color 0.2s;">rosrosrosalind@yahoo.com.sg</a></li>
-          <li>Phone: +65 9123 4567</li>
-          <li>Mon – Fri: 2pm – 9pm</li>
-          <li>Sat – Sun: 9am – 6pm</li>
-        </ul>
-      </div>
-    </div>
-    <div class="max-w-6xl mx-auto mt-10 pt-6 border-t border-gray-700 text-center text-xs text-gray-500">
-      &copy; 2025 Evo Learning Hub. All rights reserved.
     </div>
   </footer>
 
