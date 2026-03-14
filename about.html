@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us — Eugene Toh Academy</title>
+  <title>About Us — Evo Learning Hub</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -12,10 +12,11 @@
       theme: {
         extend: {
           colors: {
-            brand: { DEFAULT: '#1B6B7D', light: '#E8F4F6', dark: '#145662', darker: '#0E3D47' },
-            navy: { DEFAULT: '#1A2A3A', light: '#243B50' },
-            gold: { DEFAULT: '#D4953A', light: '#F5E6D0', dark: '#B87D2E' },
-            cream: '#F7F5F2',
+            brand: { DEFAULT: '#0099FF', light: '#E6F4FF', dark: '#0077CC', darker: '#005599' },
+            navy: { DEFAULT: '#1A2332', light: '#243344' },
+            pink: { DEFAULT: '#FF3399', light: '#FFE6F2', dark: '#CC2277' },
+            green: { DEFAULT: '#00CC44', light: '#E6FFEE', dark: '#009933' },
+            cream: '#F8FAFB',
           },
         },
       },
@@ -27,7 +28,7 @@
     h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; }
     .card-hover { transition: transform 0.2s, opacity 0.2s; }
     .card-hover:hover { transform: translateY(-4px); }
-    a:focus-visible { outline: 2px solid #1B6B7D; outline-offset: 2px; }
+    a:focus-visible { outline: 2px solid #0099FF; outline-offset: 2px; }
   </style>
 </head>
 <body class="bg-cream">
@@ -36,42 +37,38 @@
   <nav class="bg-navy sticky top-0 z-50">
     <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="brand_assets/logo.png" alt="Eugene Toh Academy" class="h-14 rounded-md">
-        <span class="text-white text-lg hidden sm:inline" style="font-family: 'Playfair Display', Georgia, serif;">Eugene Toh Academy</span>
+        <img src="brand_assets/logo.png" alt="Evo Learning Hub" class="h-14 rounded-md">
+        <span class="text-white text-lg hidden sm:inline" style="font-family: 'Playfair Display', Georgia, serif;">Evo Learning Hub</span>
       </a>
       <div class="flex items-center gap-8 text-sm font-medium">
-        <a href="index.html" class="text-gray-300 hover:text-gold" style="transition: color 0.2s;">Home</a>
-        <a href="about.html" class="text-gold hover:opacity-80" style="transition: opacity 0.2s;">About Us</a>
-        <a href="programmes.html" class="text-gray-300 hover:text-gold" style="transition: color 0.2s;">Programmes</a>
-        <a href="contact.html" class="text-gray-300 hover:text-gold" style="transition: color 0.2s;">Contact Us</a>
+        <a href="index.html" class="text-gray-300 hover:text-pink" style="transition: color 0.2s;">Home</a>
+        <a href="about.html" class="text-pink hover:opacity-80" style="transition: opacity 0.2s;">About Us</a>
+        <a href="programmes.html" class="text-gray-300 hover:text-pink" style="transition: color 0.2s;">Programmes</a>
+        <a href="contact.html" class="text-gray-300 hover:text-pink" style="transition: color 0.2s;">Contact Us</a>
       </div>
     </div>
   </nav>
 
   <!-- Hero Banner -->
-  <section class="bg-gradient-to-br from-navy via-navy-light to-brand-dark text-white py-20 px-6 relative overflow-hidden">
-    <div class="absolute inset-0 opacity-10">
-      <div class="absolute top-5 right-20 w-48 h-48 rounded-full bg-brand"></div>
-      <div class="absolute bottom-5 left-10 w-36 h-36 rounded-full bg-gold"></div>
-    </div>
-    <div class="max-w-5xl mx-auto text-center relative z-10">
+  <section class="bg-gradient-to-br from-navy via-navy-light to-brand-darker text-white py-20 px-6">
+    <div class="max-w-5xl mx-auto text-center">
       <h1 class="text-5xl font-bold mb-4">About Us</h1>
-      <p class="text-brand-light text-lg">The team behind your academic success</p>
+      <p class="text-lg text-brand-light">Discover the passion, people, and philosophy behind Evo Learning Hub</p>
     </div>
   </section>
 
   <!-- Founder's Message -->
-  <section class="py-20 px-6">
+  <section class="py-20 px-6 bg-white">
     <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-14 items-center">
       <div>
-        <img src="https://placehold.co/500x600/1A2A3A/F7F5F2?text=Eugene+Toh" alt="Eugene Toh, Founder" class="rounded-xl w-full" style="box-shadow: 0 8px 30px rgba(27,107,125,0.15);">
+        <img src="https://placehold.co/500x600/E6F4FF/0099FF?text=Founder" alt="Founder" class="rounded-2xl w-full" style="box-shadow: 0 8px 30px rgba(0,153,255,0.12);">
       </div>
       <div>
         <h2 class="text-3xl text-navy font-semibold mb-6">Founder's Message</h2>
-        <p class="leading-relaxed mb-5">When I started Eugene Toh Academy, I had a simple belief: every student can excel at economics if given the right tools and guidance. Having seen too many students struggle not because of ability, but because of unclear teaching and rote memorisation, I set out to build something different.</p>
-        <p class="leading-relaxed mb-5">Our approach focuses on deep conceptual understanding, structured essay technique, and real-world application. We don't just prepare students for exams — we teach them to think critically about the economic forces shaping our world.</p>
-        <p class="leading-relaxed">Today, with a team of 5 dedicated tutors, we continue to uphold this vision, helping each student unlock their full potential in economics.</p>
-        <p class="mt-6 font-semibold text-navy">— Eugene Toh, Founder</p>
+        <p class="leading-relaxed mb-4">"I founded Evo Learning Hub with a simple belief — that every student can excel when given the right guidance and support. Having spent over a decade in education, I saw too many students struggling not because they lacked ability, but because they lacked the confidence and tools to unlock their potential."</p>
+        <p class="leading-relaxed mb-4">"At Evo, we don't just teach subjects — we teach students how to think, how to approach problems, and how to believe in themselves. Our name says it all: we're about evolution, about helping every learner grow and transform."</p>
+        <p class="leading-relaxed mb-6">"I'm incredibly proud of the community we've built and the results our students continue to achieve. Welcome to the Evo family."</p>
+        <p class="font-semibold text-navy">— Rosalind, Founder &amp; Principal</p>
       </div>
     </div>
   </section>
@@ -81,33 +78,33 @@
     <div class="max-w-6xl mx-auto">
       <h2 class="text-3xl text-navy font-semibold text-center mb-14">Our Methodology</h2>
       <div class="grid md:grid-cols-4 gap-8">
-        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+        <div class="bg-brand-light rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
           <div class="w-12 h-12 mx-auto mb-5 bg-brand rounded-full flex items-center justify-center">
-            <span class="text-white font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">1</span>
+            <span class="text-white font-bold text-lg">1</span>
           </div>
-          <h3 class="text-lg text-navy font-semibold mb-3">Diagnose</h3>
-          <p class="text-sm leading-relaxed">We assess each student's current understanding and identify specific gaps in their economic knowledge and exam technique.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Assess</h3>
+          <p class="text-sm leading-relaxed">We begin by understanding each student's current level, learning style, and areas that need attention through a diagnostic assessment.</p>
         </div>
-        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+        <div class="bg-brand-light rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
           <div class="w-12 h-12 mx-auto mb-5 bg-brand rounded-full flex items-center justify-center">
-            <span class="text-white font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">2</span>
+            <span class="text-white font-bold text-lg">2</span>
           </div>
-          <h3 class="text-lg text-navy font-semibold mb-3">Teach</h3>
-          <p class="text-sm leading-relaxed">Clear, structured lessons that break down complex economic theories into intuitive, relatable concepts with real-world examples.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Build</h3>
+          <p class="text-sm leading-relaxed">Strong conceptual foundations are laid through clear explanations, real-world examples, and step-by-step problem-solving techniques.</p>
         </div>
-        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+        <div class="bg-brand-light rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
           <div class="w-12 h-12 mx-auto mb-5 bg-brand rounded-full flex items-center justify-center">
-            <span class="text-white font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">3</span>
+            <span class="text-white font-bold text-lg">3</span>
           </div>
           <h3 class="text-lg text-navy font-semibold mb-3">Practice</h3>
-          <p class="text-sm leading-relaxed">Rigorous practice with curated essay questions, case studies, and data response exercises with detailed feedback.</p>
+          <p class="text-sm leading-relaxed">Students reinforce their understanding through targeted practice — worksheets, past-year papers, and timed exam simulations.</p>
         </div>
-        <div class="card-hover bg-cream rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
+        <div class="bg-brand-light rounded-xl p-8 text-center" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
           <div class="w-12 h-12 mx-auto mb-5 bg-brand rounded-full flex items-center justify-center">
-            <span class="text-white font-bold text-lg" style="font-family: 'Playfair Display', Georgia, serif;">4</span>
+            <span class="text-white font-bold text-lg">4</span>
           </div>
-          <h3 class="text-lg text-navy font-semibold mb-3">Refine</h3>
-          <p class="text-sm leading-relaxed">Continuous refinement of exam technique, essay structure, and analytical skills through personalised coaching.</p>
+          <h3 class="text-lg text-navy font-semibold mb-3">Excel</h3>
+          <p class="text-sm leading-relaxed">With regular feedback and progress reviews, students build confidence and develop the independent learning skills to excel.</p>
         </div>
       </div>
     </div>
@@ -117,29 +114,29 @@
   <section class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
       <h2 class="text-3xl text-navy font-semibold text-center mb-14">Our Teaching Team</h2>
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="card-hover bg-white rounded-xl overflow-hidden" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
-          <img src="https://placehold.co/400x400/1B6B7D/FFFFFF?text=Eugene+Toh" alt="Eugene Toh" class="w-full h-56 object-cover">
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="card-hover bg-white rounded-xl overflow-hidden" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
+          <img src="https://placehold.co/400x320/FFE6F2/FF3399?text=Rosalind" alt="Ms Rosalind" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-lg text-navy font-semibold mb-1">Eugene Toh</h3>
-            <p class="text-brand text-sm font-medium mb-3">Founder & Lead Economics Tutor</p>
-            <p class="text-sm leading-relaxed">NUS Economics graduate with 8+ years of teaching experience. Specialises in H2 Economics essay technique and case study analysis.</p>
+            <h3 class="text-xl text-navy font-semibold mb-1">Ms Rosalind</h3>
+            <p class="text-sm text-pink font-medium mb-3">Mathematics &amp; Science</p>
+            <p class="text-sm leading-relaxed">With over 12 years of teaching experience, Ms Rosalind specialises in making complex mathematical concepts intuitive and accessible for students of all levels.</p>
           </div>
         </div>
-        <div class="card-hover bg-white rounded-xl overflow-hidden" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
-          <img src="https://placehold.co/400x400/1B6B7D/FFFFFF?text=Rachel+Tan" alt="Rachel Tan" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
+          <img src="https://placehold.co/400x320/E6F4FF/0099FF?text=Mr+Daniel" alt="Mr Daniel Ong" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-lg text-navy font-semibold mb-1">Rachel Tan</h3>
-            <p class="text-brand text-sm font-medium mb-3">Senior Economics Tutor</p>
-            <p class="text-sm leading-relaxed">Former MOE economics teacher with deep expertise in microeconomics and market failure topics. Known for her patient and clear teaching style.</p>
+            <h3 class="text-xl text-navy font-semibold mb-1">Mr Daniel Ong</h3>
+            <p class="text-sm text-pink font-medium mb-3">Physics &amp; Chemistry</p>
+            <p class="text-sm leading-relaxed">A former MOE teacher with 8 years of experience, Mr Daniel combines rigorous exam preparation with hands-on demonstrations that bring science to life.</p>
           </div>
         </div>
-        <div class="card-hover bg-white rounded-xl overflow-hidden" style="box-shadow: 0 4px 20px rgba(27,107,125,0.08);">
-          <img src="https://placehold.co/400x400/1B6B7D/FFFFFF?text=Daniel+Koh" alt="Daniel Koh" class="w-full h-56 object-cover">
+        <div class="card-hover bg-white rounded-xl overflow-hidden" style="box-shadow: 0 4px 20px rgba(0,153,255,0.08);">
+          <img src="https://placehold.co/400x320/E6FFEE/00CC44?text=Ms+Karen" alt="Ms Karen Lim" class="w-full h-56 object-cover">
           <div class="p-6">
-            <h3 class="text-lg text-navy font-semibold mb-1">Daniel Koh</h3>
-            <p class="text-brand text-sm font-medium mb-3">Economics & GP Tutor</p>
-            <p class="text-sm leading-relaxed">SMU Economics honours graduate. Specialises in macroeconomics and General Paper, helping students connect economic concepts to current affairs.</p>
+            <h3 class="text-xl text-navy font-semibold mb-1">Ms Karen Lim</h3>
+            <p class="text-sm text-pink font-medium mb-3">English &amp; General Paper</p>
+            <p class="text-sm leading-relaxed">An English literature graduate with 10 years of tutoring experience, Ms Karen helps students develop strong writing skills and critical thinking abilities.</p>
           </div>
         </div>
       </div>
@@ -150,22 +147,22 @@
   <footer class="bg-navy text-gray-300 py-14 px-6">
     <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
       <div>
-        <h3 class="text-lg text-white font-semibold mb-4" style="font-family: 'Playfair Display', Georgia, serif;">Eugene Toh Academy</h3>
-        <p class="text-sm leading-relaxed">Singapore's trusted economics tuition centre, dedicated to helping students achieve academic excellence.</p>
+        <h3 class="text-lg text-white font-semibold mb-4" style="font-family: 'Playfair Display', Georgia, serif;">Evo Learning Hub</h3>
+        <p class="text-sm leading-relaxed">Empowering students to evolve, grow, and achieve academic excellence through personalised learning and dedicated mentorship.</p>
       </div>
       <div>
         <h4 class="font-semibold text-white mb-4">Quick Links</h4>
         <ul class="space-y-2 text-sm">
-          <li><a href="index.html" class="hover:text-gold" style="transition: color 0.2s;">Home</a></li>
-          <li><a href="about.html" class="hover:text-gold" style="transition: color 0.2s;">About Us</a></li>
-          <li><a href="programmes.html" class="hover:text-gold" style="transition: color 0.2s;">Programmes</a></li>
-          <li><a href="contact.html" class="hover:text-gold" style="transition: color 0.2s;">Contact Us</a></li>
+          <li><a href="index.html" class="hover:text-pink" style="transition: color 0.2s;">Home</a></li>
+          <li><a href="about.html" class="hover:text-pink" style="transition: color 0.2s;">About Us</a></li>
+          <li><a href="programmes.html" class="hover:text-pink" style="transition: color 0.2s;">Programmes</a></li>
+          <li><a href="contact.html" class="hover:text-pink" style="transition: color 0.2s;">Contact Us</a></li>
         </ul>
       </div>
       <div>
         <h4 class="font-semibold text-white mb-4">Get In Touch</h4>
         <ul class="space-y-2 text-sm">
-          <li>Email: <a href="mailto:eugene@tuitiongenius.com" class="hover:text-gold" style="transition: color 0.2s;">eugene@tuitiongenius.com</a></li>
+          <li>Email: <a href="mailto:rosrosrosalind@yahoo.com.sg" class="hover:text-pink" style="transition: color 0.2s;">rosrosrosalind@yahoo.com.sg</a></li>
           <li>Phone: +65 9123 4567</li>
           <li>Mon – Fri: 2pm – 9pm</li>
           <li>Sat – Sun: 9am – 6pm</li>
@@ -173,7 +170,7 @@
       </div>
     </div>
     <div class="max-w-6xl mx-auto mt-10 pt-6 border-t border-gray-700 text-center text-xs text-gray-500">
-      &copy; 2025 Eugene Toh Academy. All rights reserved.
+      &copy; 2025 Evo Learning Hub. All rights reserved.
     </div>
   </footer>
 
